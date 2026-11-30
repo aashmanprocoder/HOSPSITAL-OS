@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121d27">
+  <meta name="description" content="Haven Hospital OS — one clear workspace for patients, appointments, rooms, labs, and hospital operations.">
+  <title>Haven Hospital OS — Care, connected</title>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Haven Hospital OS home"><span class="wordmark-icon">✳</span><span><b>haven</b><small>HOSPITAL OS</small></span></a>
+    <button class="mobile-nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#story">The story</a><a href="#workflows">Workflows</a><a href="#modules">Modules</a><a href="#trust">Trust</a>
+      <a class="nav-cta" href="workspace.html">Open the workspace <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-dark">
+      <div class="hero-grid shell">
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-light"><span class="live-dot"></span> HAVEN · HOSPITAL OPERATING SYSTEM</div>
+          <h1>The whole hospital,<br>connected around <em>care.</em></h1>
+          <p class="hero-lede">A shared workspace for the day’s patient visits, care teams, room availability, lab work, and billing — so every team can see what needs attention next.</p>
+          <div class="hero-actions"><a class="button button-mint" href="workspace.html">Explore the workspace <span>↗</span></a><a class="text-button" href="#story">See how it fits together <span>↓</span></a></div>
+          <p class="hero-footnote"><span>◎</span> No sign-up · Fictional sample data · Opens in your browser</p>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of the Haven hospital dashboard">
+          <div class="glow glow-one"></div><div class="glow glow-two"></div>
+          <div class="mock-window">
+            <div class="mock-top"><span class="mock-brand"><i>✳</i> haven <small>HOSPITAL OS</small></span><span class="mock-date">MONDAY, NOV 30 <b>⌄</b></span><span class="mock-user">AM</span></div>
+            <div class="mock-content">
+              <div class="mock-title"><div><small>MONDAY, NOVEMBER 30</small><strong>Good morning, Alex</strong></div><span class="mock-action">＋ Add patient</span></div>
+              <div class="mock-stats"><div><small>Patients today</small><b>248</b><i>↑ 8.2%</i></div><div><small>Care team</small><b>40</b><i>6 on duty</i></div><div><small>Rooms in use</small><b>76%</b><i>12 available</i></div></div>
+              <div class="mock-columns"><div class="mock-card mock-schedule"><div class="mock-card-head"><b>Up next</b><span>Full schedule →</span></div><div class="mock-row"><span class="mock-avatar mint">ME</span><span><b>Mara Ellis</b><small>Cardiology · Dr. Brooks</small></span><time>09:00</time></div><div class="mock-row"><span class="mock-avatar blue">OC</span><span><b>Owen Carter</b><small>Neurology · Dr. Park</small></span><time>09:30</time></div><div class="mock-row"><span class="mock-avatar peach">SB</span><span><b>Sofia Bennett</b><small>Orthopedics · Dr. Lin</small></span><time>10:00</time></div></div>
+                <div class="mock-card mock-rooms"><div class="mock-card-head"><b>Rooms & beds</b><span>Today</span></div><div class="room-ring"><span><b>76%</b><small>occupied</small></span></div><div class="room-key"><i></i> Occupied <b>38</b></div><div class="room-key"><i></i> Available <b>12</b></div><div class="room-key"><i></i> Cleaning <b>4</b></div></div></div>
+              <div class="mock-bottom"><span class="mock-check">✓</span><span><b>Everything in one view</b><small>Appointments, reports, rooms, and recent updates.</small></span><span class="mock-arrow">↗</span></div>
+            </div>
+          </div>
+          <div class="float-note note-left"><span class="float-icon violet">⚗</span><span><b>Lab report ready</b><small>Owen Carter · just now</small></span><i>●</i></div>
+          <div class="float-note note-right"><span class="float-icon amber">▱</span><span><b>Bed A-103 open</b><small>General ward</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom shell"><span>ONE SHARED VIEW FOR THE PEOPLE WHO KEEP A HOSPITAL MOVING</span><div><i>Front desk</i><b>·</b><i>Care teams</i><b>·</b><i>Diagnostics</i><b>·</b><i>Operations</i></div></div>
+    </section>
+
+    <section class="signal-strip" id="signals"><div class="shell signal-grid">
+      <a href="workspace.html"><span>VISITS ON THE SAMPLE SCHEDULE</span><strong>248</strong><small>Open the workspace <b>↗</b></small></a>
+      <a href="workspace.html"><span>CARE TEAM PROFILES</span><strong>40</strong><small>See the people view <b>↗</b></small></a>
+      <a href="workspace.html"><span>ROOMS AVAILABLE</span><strong>12</strong><small>Review bed status <b>↗</b></small></a>
+      <a href="workspace.html"><span>REPORTS TO REVIEW</span><strong>06</strong><small>Go to lab reports <b>↗</b></small></a>
+    </div></section>
+
+    <section class="section section-story" id="story"><div class="shell">
+      <div class="section-intro"><p class="eyebrow">THE EVERYDAY REALITY</p><h2>Good care takes a lot of coordination.</h2><p>Information travels between people, rooms, and departments all day. Haven gives the work a shared place to land, so it’s easier to see what happened and what’s waiting.</p></div>
+      <div class="thread-layout"><div class="thread-list" role="tablist" aria-label="Hospital workflow challenges">
+        <button class="thread-tab active" role="tab" aria-selected="true" data-thread="0"><span>01</span> Patient details are repeated <b>↗</b></button>
+        <button class="thread-tab" role="tab" aria-selected="false" data-thread="1"><span>02</span> Schedules live in separate places <b>↗</b></button>
+        <button class="thread-tab" role="tab" aria-selected="false" data-thread="2"><span>03</span> Room status changes quickly <b>↗</b></button>
+        <button class="thread-tab" role="tab" aria-selected="false" data-thread="3"><span>04</span> Test requests need follow-up <b>↗</b></button>
+        <button class="thread-tab" role="tab" aria-selected="false" data-thread="4"><span>05</span> Hand-offs need a clear owner <b>↗</b></button>
+        <button class="thread-tab" role="tab" aria-selected="false" data-thread="5"><span>06</span> Charges are hard to reconcile <b>↗</b></button>
+        <button class="thread-tab" role="tab" aria-selected="false" data-thread="6"><span>07</span> Leaders need the whole picture <b>↗</b></button>
+      </div><article class="thread-detail" id="threadDetail" role="tabpanel">
+        <div class="thread-count">LOOSE THREAD 1 OF 7 <span>· PATIENT RECORDS</span></div>
+        <h3>Patient details are repeated.</h3><p>A name, visit, and assigned clinician can end up in different lists. Teams spend time reconciling the pieces before they can move the work forward.</p>
+        <div class="thread-demo"><div class="demo-kicker">IN HAVEN</div><div class="demo-line"><span class="demo-icon">♙</span><span><b>One patient record</b><small>Visits, assigned clinician, reports, and room status in one place.</small></span><span class="demo-ok">✓</span></div><div class="demo-line"><span class="demo-icon mint-icon">◷</span><span><b>A visible activity trail</b><small>See recent updates attached to the workspace.</small></span><span class="demo-ok">✓</span></div></div>
+        <a class="inline-link" href="workspace.html">Open the patient directory <span>→</span></a>
+      </article></div>
+    </div></section>
+
+    <section class="section section-tint" id="workflows"><div class="shell">
+      <div class="section-intro centered"><p class="eyebrow">FOLLOW THE WORK</p><h2>One day. Many teams. A clearer hand-off.</h2><p>Choose a moment in the hospital day to see how each workspace connects back to the same set of records.</p></div>
+      <div class="workflow-tabs" role="tablist" aria-label="Hospital day workflows"><button class="workflow-tab active" role="tab" aria-selected="true" data-flow="0">Arrival</button><button class="workflow-tab" role="tab" aria-selected="false" data-flow="1">Appointments</button><button class="workflow-tab" role="tab" aria-selected="false" data-flow="2">Rooms</button><button class="workflow-tab" role="tab" aria-selected="false" data-flow="3">Lab work</button><button class="workflow-tab" role="tab" aria-selected="false" data-flow="4">Billing</button></div>
+      <div class="workflow-panel" id="workflowPanel" role="tabpanel"><div class="workflow-copy"><span class="workflow-step">STEP 01 · FRONT DESK</span><h3>A patient arrives. The visit has a place to start.</h3><p>Register a patient once, then see their assigned clinician and the appointments connected to that record. Keep the next step visible for the team.</p><ul class="check-list"><li><span>✓</span> Patient record with contact and visit details</li><li><span>✓</span> Appointment linked to a clinician</li><li><span>✓</span> Status updates shared across the workspace</li></ul><a class="button button-ink" href="workspace.html">See the patient workspace <span>↗</span></a></div><div class="workflow-visual"><div class="journey-card"><div class="journey-top"><span>VISIT RECORD</span><span class="soft-status">● SCHEDULED</span></div><div class="journey-person"><span class="journey-avatar">ME</span><span><b>Mara Ellis</b><small>PT-1048 · Cardiology</small></span></div><div class="journey-divider"></div><div class="journey-detail"><span>Assigned clinician</span><b>Dr. Nadia Brooks</b></div><div class="journey-detail"><span>Appointment</span><b>Today · 09:00</b></div><div class="journey-detail"><span>Current status</span><b class="teal-text">Checked in</b></div><div class="journey-progress"><i class="done"></i><i></i><i></i><i></i><small>Arrival → Visit → Follow-up → Close</small></div></div><div class="journey-float"><span>✓</span> Activity is attached to the record</div></div></div>
+    </div></section>
+
+    <section class="section section-dark section-roles"><div class="shell roles-grid">
+      <div class="roles-copy"><p class="eyebrow eyebrow-light">ONE WORKSPACE, DIFFERENT VIEWS</p><h2>Make the next step clear for every role.</h2><p>People can move from the queue they own to the record they need — without losing sight of the wider day.</p>
+        <div class="role-tabs" role="tablist" aria-label="Workspace roles"><button class="role-tab active" role="tab" aria-selected="true" data-role="0">Hospital admin</button><button class="role-tab" role="tab" aria-selected="false" data-role="1">Front desk</button><button class="role-tab" role="tab" aria-selected="false" data-role="2">Care team</button><button class="role-tab" role="tab" aria-selected="false" data-role="3">Diagnostics</button><button class="role-tab" role="tab" aria-selected="false" data-role="4">Billing</button></div>
+      </div><div class="role-preview" id="rolePreview" role="tabpanel"><div class="role-preview-top"><span class="role-label">THE ADMIN VIEW</span><span class="role-status"><i></i> SAMPLE WORKSPACE</span></div><h3>See what needs attention across the hospital.</h3><div class="role-tasks"><div><span class="task-bullet task-blue">◷</span><span><b>Appointments</b><small>Upcoming visits and clinician assignments</small></span><strong>08</strong></div><div><span class="task-bullet task-green">▱</span><span><b>Room availability</b><small>Open beds and rooms being cleaned</small></span><strong>12</strong></div><div><span class="task-bullet task-violet">⚗</span><span><b>Lab reports</b><small>Reports waiting for review</small></span><strong>06</strong></div></div><a href="workspace.html" class="role-open">Open this view <span>↗</span></a></div>
+    </div></section>
+
+    <section class="section section-modules" id="modules"><div class="shell">
+      <div class="section-heading-row"><div class="section-intro"><p class="eyebrow">A PRACTICAL STARTING POINT</p><h2>The essential parts of the day, together.</h2><p>Explore the sample modules. The local workspace is interactive and keeps its example data in your browser.</p></div><a class="button button-outline" href="workspace.html">Open all modules <span>↗</span></a></div>
+      <div class="module-toolbar"><div class="module-filters" role="group" aria-label="Filter modules"><button class="module-filter active" data-filter="all">All <span>8</span></button><button class="module-filter" data-filter="care">Care operations <span>3</span></button><button class="module-filter" data-filter="records">Records <span>3</span></button><button class="module-filter" data-filter="insights">Insights <span>2</span></button></div><label class="module-search"><span>⌕</span><input id="moduleSearch" type="search" placeholder="Find a module…"></label></div>
+      <div class="module-grid" id="moduleGrid">
+        <a class="module-card" data-category="records" data-name="patients patient records" href="workspace.html"><span class="module-icon icon-blue">♙</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Patients</h3><p>Patient details and visit history in a searchable directory.</p><span class="module-link">Open directory <b>↗</b></span></a>
+        <a class="module-card" data-category="care" data-name="appointments schedule visits" href="workspace.html"><span class="module-icon icon-violet">▦</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Appointments</h3><p>Schedule visits, assign clinicians, and track appointment status.</p><span class="module-link">Open schedule <b>↗</b></span></a>
+        <a class="module-card" data-category="care" data-name="rooms beds availability" href="workspace.html"><span class="module-icon icon-teal">▱</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Rooms & beds</h3><p>See occupied, available, and cleaning status on the bed board.</p><span class="module-link">View bed board <b>↗</b></span></a>
+        <a class="module-card" data-category="care" data-name="lab reports diagnostics tests" href="workspace.html"><span class="module-icon icon-orange">⚗</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Lab reports</h3><p>Track requests and mark sample reports ready to review.</p><span class="module-link">Open diagnostics <b>↗</b></span></a>
+        <a class="module-card" data-category="records" data-name="care team doctors clinicians" href="workspace.html"><span class="module-icon icon-pink">✚</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Care team</h3><p>Browse clinicians, specialties, and duty status.</p><span class="module-link">Meet the team <b>↗</b></span></a>
+        <a class="module-card" data-category="records" data-name="billing transactions charges" href="workspace.html"><span class="module-icon icon-blue">▤</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Billing</h3><p>Record example charges and keep payment status visible.</p><span class="module-link">Open billing <b>↗</b></span></a>
+        <a class="module-card" data-category="insights" data-name="reports trends metrics" href="workspace.html"><span class="module-icon icon-teal">◷</span><span class="module-tag tag-sample">SAMPLE VIEW</span><h3>Reports</h3><p>Review an illustrative overview of activity and capacity.</p><span class="module-link">View insights <b>↗</b></span></a>
+        <a class="module-card" data-category="insights" data-name="activity log updates" href="workspace.html"><span class="module-icon icon-violet">↗</span><span class="module-tag tag-live">INTERACTIVE</span><h3>Activity trail</h3><p>See a recent list of changes made in the workspace.</p><span class="module-link">See activity <b>↗</b></span></a>
+      </div><p class="module-empty" id="moduleEmpty" hidden>No modules match that search.</p>
+    </div></section>
+
+    <section class="section section-tint" id="trust"><div class="shell trust-grid"><div class="trust-copy"><p class="eyebrow">BUILT AROUND SHARED CONTEXT</p><h2>A clearer record.<br>A human in the loop.</h2><p>Hospital work needs accountability. Haven keeps updates visible in the local demo and leaves consequential steps with a person.</p><a class="inline-link" href="workspace.html">Review the activity trail <span>→</span></a></div><div class="trust-cards"><article class="trust-card"><span class="trust-number">01</span><div><h3>One view of the work</h3><p>Patient, appointment, room, lab, and billing screens sit in one workspace.</p></div><span class="trust-symbol">◉</span></article><article class="trust-card"><span class="trust-number">02</span><div><h3>Updates stay visible</h3><p>Every sample workflow adds a recent update to the activity list.</p></div><span class="trust-symbol">↗</span></article><article class="trust-card"><span class="trust-number">03</span><div><h3>Example data is labeled</h3><p>Sample records are fictional, and illustrative reports are identified.</p></div><span class="trust-symbol">✓</span></article><article class="trust-card"><span class="trust-number">04</span><div><h3>Designed as a local demo</h3><p>There is no sign-in, server, secure access control, or hospital integration.</p></div><span class="trust-symbol">⌂</span></article></div></div></section>
+
+    <section class="steps-section"><div class="shell"><div class="section-intro centered"><p class="eyebrow eyebrow-light">GETTING STARTED</p><h2>Take a look around in three steps.</h2><p>Start with the example workspace and explore how the daily views fit together.</p></div><div class="step-grid"><article><span>01</span><h3>Open the workspace</h3><p>Jump into the sample hospital dashboard. No account or setup required.</p></article><article><span>02</span><h3>Follow a record</h3><p>Open a patient, appointment, bed, or report and see what is connected.</p></article><article><span>03</span><h3>Try a safe update</h3><p>Add a sample record or change a status. Updates stay in this browser.</p></article></div></div></section>
+
+    <section class="final-cta"><div class="shell final-cta-inner"><div><p class="eyebrow eyebrow-light">YOUR HOSPITAL DAY, IN ONE PLACE</p><h2>See how Haven Hospital OS fits together.</h2><p>Open the local workspace and explore the sample screens.</p></div><a class="button button-mint" href="workspace.html">Enter the workspace <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-main"><a class="wordmark footer-wordmark" href="#top"><span class="wordmark-icon">✳</span><span><b>haven</b><small>HOSPITAL OS</small></span></a><p>Care, connected. <span>One local demo workspace for the work around care.</span></p><div class="footer-links"><a href="#story">The story</a><a href="#modules">Modules</a><a href="workspace.html">Open demo ↗</a></div></div><div class="shell footer-legal"><span>© 2026 Haven Hospital OS · Local sample workspace</span><span>Fictional data · Not for clinical or operational use</span></div></footer>
+  <script src="landing.js"></script>
+</body>
+</html>

@@ -1,20 +1,19 @@
 # Haven Hospital OS
 
-A responsive, interactive hospital operations dashboard inspired by the supplied CarePoint screenshot and the linked InvoiceOS demo. It brings patient records, the care team, appointments, beds, labs, billing, reports, and workspace settings into one small local application.
+A responsive, interactive hospital operations demo with a story-led landing page and a separate sample workspace. The visual structure takes inspiration from the supplied CarePoint dashboard and the linked InvoiceOS demo, adapted for hospital teams.
 
 ## Open the site
 
-Open `index.html` in a current browser. The project uses plain HTML, CSS, and JavaScript, so it does not need an install step or a server.
+Open `index.html` in a current browser to view the landing page. Use **Open the workspace** to enter the dashboard, or open `workspace.html` directly. Both pages use plain HTML, CSS, and JavaScript and do not require an install step or a server.
 
-## What works
+## Included workflows
 
-- Navigate between the dashboard and each department workspace.
-- Add patient and clinician records, schedule appointments, create lab requests, and add patient charges.
-- Complete appointments, mark lab results ready, record payments, and assign or release beds.
-- Search patient and clinician records, filter appointment status, and export CSV reports.
-- Update hospital profile settings, switch the color theme, and download a workspace backup.
-- Keep changes in this browser using local storage.
+- Search and add patients and clinicians.
+- Schedule appointments and mark a visit complete.
+- Assign beds, release them into cleaning, and mark them available again.
+- Add lab requests and update report status.
+- Add example charges and record payments.
+- Review reports, adjust appearance, and download a workspace data backup.
+- Explore the landing page's workflow stories, role views, and searchable module cards.
 
-## Demo data and use
-
-The preloaded people and records are fictional examples. This is a local product prototype, not a connected hospital information system. It has no sign-in, server, database, clinical integrations, or access controls; do not enter real patient information or use it to make care, billing, or staffing decisions. Local browser data can be cleared by the browser and is not a secure backup.
+Changes are stored in this browser using local storage. The example people and records are fictional. This is a local product demo, not a connected hospital information system; it has no sign-in, server, secure access controls, or clinical integrations. Do not enter real patient information or use it to make care, billing, or staffing decisions.
