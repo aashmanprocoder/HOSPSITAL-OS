@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="description" content="Haven Hospital OS — a local hospital operations dashboard demo.">
+  <title>Haven · Hospital OS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Haven home">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5v30M5 20h30"/><path d="M10 10c3 4 5 6 10 6s7-2 10-6M10 30c3-4 5-6 10-6s7 2 10 6"/></svg></span>
+        <span><strong>haven</strong><small>HOSPITAL OS</small></span>
+      </a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span><span>Overview</span></button>
+        <button class="nav-item" data-page="patients"><span class="nav-icon">♙</span><span>Patients</span><span class="nav-count" id="patientNavCount"></span></button>
+        <button class="nav-item" data-page="doctors"><span class="nav-icon">✚</span><span>Care team</span></button>
+        <button class="nav-item" data-page="appointments"><span class="nav-icon">▦</span><span>Appointments</span><span class="nav-count" id="apptNavCount">8</span></button>
+        <button class="nav-item" data-page="beds"><span class="nav-icon">▱</span><span>Rooms & beds</span></button>
+        <button class="nav-item" data-page="lab"><span class="nav-icon">⚗</span><span>Lab reports</span><span class="nav-count warm" id="labNavCount"></span></button>
+        <button class="nav-item" data-page="billing"><span class="nav-icon">▤</span><span>Billing</span></button>
+      </nav>
+      <div class="nav-label secondary-label">MANAGEMENT</div>
+      <nav class="primary-nav" aria-label="Management navigation">
+        <button class="nav-item" data-page="reports"><span class="nav-icon">◷</span><span>Reports</span></button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-orb">✦</div><strong>Need a hand?</strong><span>Visit the help center for a quick tour.</span><button data-action="help">Open help center <span>↗</span></button></div>
+        <button class="profile-row" data-action="profile"><span class="avatar avatar-admin">AM</span><span class="profile-text"><strong id="adminName">Alex Morgan</strong><small>Hospital administrator</small></span><span class="profile-more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" aria-label="Open navigation" data-action="menu">☰</button>
+        <div class="breadcrumb"><span>Haven Hospital</span><span class="crumb-slash">/</span><strong id="crumbCurrent">Overview</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search patients, doctors…" autocomplete="off"><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" aria-label="View activity" data-action="activity"><span>♧</span><i></i></button>
+          <div class="top-divider"></div>
+          <button class="top-date" data-action="date"><span class="calendar-mini">▦</span><span id="todayLabel"></span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+      <div class="page-wrap" id="view" aria-live="polite"></div>
+      <footer class="footer"><span>Haven Hospital OS <b>•</b> Local demo workspace</span><span><i class="status-dot"></i> All changes saved on this device</span></footer>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
