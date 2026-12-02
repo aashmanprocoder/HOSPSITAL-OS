@@ -1,7 +1,1556 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Haven Hospital OS · Workspace</title><style>
-:root{--bg:#f4f7f8;--card:#fff;--ink:#1c2933;--muted:#7a8993;--line:#e6edf0;--blue:#487ced;--mint:#2fa587;--soft:#edf4ff;--shadow:0 8px 28px #1b344008;font:14px 'Segoe UI',Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer}.layout{min-height:100vh}.side{width:238px;position:fixed;inset:0 auto 0 0;background:#fff;border-right:1px solid var(--line);padding:24px 15px;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:10px;padding:0 10px 32px;color:var(--ink);text-decoration:none}.brand i{font-style:normal;display:grid;place-items:center;background:#e9f7f2;color:#2fa587;width:35px;height:35px;border-radius:11px;font-size:20px}.brand b{font-size:20px;letter-spacing:-1px}.brand small{display:block;color:#83928e;font-size:8px;letter-spacing:1.4px;font-weight:700}.label{padding:0 12px;margin:10px 0;color:#9ba8ae;font-size:9px;letter-spacing:1.2px;font-weight:700}.nav{display:grid;gap:4px}.nav button{border:0;border-radius:9px;background:transparent;text-align:left;padding:11px 12px;color:#70808a;font-size:12px}.nav button:hover{background:#f6f9fa}.nav button.active{background:#edf3ff;color:#4778e1;font-weight:700}.side-bottom{margin-top:auto;border-top:1px solid var(--line);padding:14px 9px 0;font-size:11px}.side-bottom span{display:block;color:#8c9aa2;margin-top:3px;font-size:10px}.main{margin-left:238px;min-height:100vh}.top{height:69px;padding:0 32px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:3}.crumb{font-size:11px;color:#93a0a7}.crumb b{color:#27353f;margin-left:9px}.top-actions{display:flex;align-items:center;gap:12px}.search{height:35px;width:min(280px,35vw);border:1px solid var(--line);border-radius:9px;padding:0 11px;outline:0;background:#f9fbfc;font-size:11px}.top button,.ghost{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 11px;color:#657680;font-size:10px}.wrap{max-width:1370px;margin:auto;padding:29px 32px 36px}.head{display:flex;justify-content:space-between;align-items:flex-end;gap:15px;margin-bottom:21px}.overline{font-size:9px;font-weight:700;letter-spacing:1.2px;color:#7f908d;margin:0 0 5px}.head h1{font-size:25px;letter-spacing:-.8px;margin:0}.head p{font-size:11px;color:#89979e;margin:5px 0 0}.actions{display:flex;gap:8px}.btn{border:1px solid #e2e9ed;border-radius:8px;background:#fff;color:#5c6c76;padding:9px 13px;font-size:10px;font-weight:600}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.primary:hover{background:#3268d7}.grid{display:grid;gap:14px}.metrics{grid-template-columns:repeat(4,1fr);margin-bottom:14px}.metric,.card{background:var(--card);border:1px solid #e9eef1;border-radius:14px;box-shadow:var(--shadow)}.metric{padding:16px}.metric small{color:#829099;font-size:10px}.metric strong{display:block;font-size:26px;letter-spacing:-1px;margin:7px 0 2px}.metric span{font-size:9px;color:#31a181}.rows{grid-template-columns:1.4fr 1fr;margin-bottom:14px}.card{padding:18px}.card h2{font-size:13px;margin:0}.caption{font-size:9px;color:#98a4aa;margin-top:4px}.cardhead{display:flex;justify-content:space-between;gap:10px;margin-bottom:15px}.link{border:0;background:none;padding:0;color:#6684c7;font-size:10px;font-weight:700}.visit{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #f0f3f5}.visit:first-of-type{border-top:0}.avatar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#e6f1ee;color:#39816c;font-size:9px;font-weight:700}.visit b{display:block;font-size:10px}.visit small{display:block;color:#8d9aa1;font-size:9px;margin-top:2px}.visit time{font-size:10px;font-weight:700;color:#71808a}.barline{display:flex;align-items:center;gap:9px;margin:15px 0;font-size:10px;color:#6d7b84}.barline span{flex:1;height:6px;border-radius:9px;background:#eef2f4;overflow:hidden}.barline i{display:block;height:100%;background:#7d9eea;border-radius:9px}.feed{padding:10px 0;border-top:1px solid #f0f3f5;font-size:10px;color:#596974}.feed:first-of-type{border-top:0}.feed small{display:block;color:#9aa6ac;margin-top:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 13px}.filter{border:1px solid var(--line);border-radius:8px;background:#fff;color:#66757f;padding:8px 10px;font-size:10px}.tablewrap{overflow:auto;padding:0}.table{width:100%;min-width:650px;border-collapse:collapse}.table th{text-align:left;background:#fbfcfd;color:#91a0a7;font-size:8px;letter-spacing:.7px;text-transform:uppercase;padding:12px 15px;border-bottom:1px solid var(--line)}.table td{padding:13px 15px;border-bottom:1px solid #f0f3f5;font-size:10px;color:#64737d;white-space:nowrap}.table tr:last-child td{border-bottom:0}.table td b{color:#33434d}.pill{display:inline-block;border-radius:20px;background:#edf4ff;color:#6182ce;padding:4px 8px;font-size:8px;font-weight:700}.pill.green{background:#eaf7f1;color:#2e9a7c}.pill.orange{background:#fff4e5;color:#c89042}.pill.gray{background:#f0f3f5;color:#74828a}.rowbtn{border:0;background:none;color:#557ccc;font-size:9px;font-weight:700}.beds{grid-template-columns:repeat(5,1fr)}.bed{border:1px solid var(--line);background:white;border-radius:11px;padding:13px;min-height:98px}.bed b{font-size:11px}.bed small{display:block;font-size:9px;color:#829099;margin:8px 0}.bed button{border:0;background:none;padding:0;color:#587ec9;font-size:9px;font-weight:700}.bed.occupied{background:#f4f7ff}.bed.cleaning{background:#fffaf2}.empty{text-align:center;padding:38px;color:#94a0a6}.modalback{position:fixed;inset:0;background:#1c2b3855;display:grid;place-items:center;padding:15px;z-index:10}.modal{background:#fff;border-radius:14px;width:min(440px,100%);box-shadow:0 20px 60px #10213333;padding:22px}.modal h2{font-size:17px;margin:0}.modal p{font-size:10px;color:#829099}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:9px;color:#64737b;font-weight:700}.field input,.field select{width:100%;padding:9px;border:1px solid var(--line);border-radius:7px;font-size:10px}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.toast{position:fixed;bottom:20px;right:20px;background:#233740;color:#fff;border-radius:9px;padding:11px 15px;font-size:10px;z-index:12;box-shadow:0 10px 30px #142d3340}.footer{display:flex;justify-content:space-between;color:#9aa6ac;font-size:9px;margin-top:22px}.dark{--bg:#151e25;--card:#202c34;--ink:#e5ecef;--line:#31404a;color:var(--ink)}.dark .side,.dark .top,.dark .card,.dark .metric,.dark .bed,.dark .btn,.dark .ghost,.dark .filter,.dark .table th{background:#202c34;color:#e5ecef;border-color:#31404a}.dark .nav button{color:#b2bfc4}.dark .nav button.active{background:#283b55;color:#90b1fb}.dark .table td,.dark .visit,.dark .feed{border-color:#31404a;color:#b4c0c5}.dark .table td b,.dark .visit b{color:#e5ecef}.dark .search{background:#18232a;color:#e5ecef;border-color:#31404a}.dark .bed.occupied{background:#28354a}.dark .bed.cleaning{background:#3c3325}
-@media(max-width:950px){.side{width:205px}.main{margin-left:205px}.wrap{padding:24px 20px}.top{padding:0 20px}.beds{grid-template-columns:repeat(4,1fr)}}@media(max-width:680px){.side{position:static;width:auto;height:auto;padding:11px 15px;border-right:0;border-bottom:1px solid var(--line);display:block}.brand{padding:0}.side .label,.side .nav,.side-bottom{display:none}.main{margin:0}.top{height:56px;padding:0 14px}.search{width:36px;border:0;background:transparent}.search:focus{position:absolute;left:12px;right:12px;width:auto;background:#fff;border:1px solid var(--line)}.wrap{padding:20px 13px}.head{align-items:flex-start;flex-direction:column}.head h1{font-size:22px}.metrics{grid-template-columns:1fr 1fr;gap:8px}.metric{padding:12px}.metric strong{font-size:22px}.rows{grid-template-columns:1fr}.beds{grid-template-columns:repeat(2,1fr)}.actions{width:100%}.actions .btn{flex:1}.footer{gap:10px;flex-wrap:wrap}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}}
-</style></head><body><div class="layout"><aside class="side"><a href="workspace.html" class="brand"><i>✳</i><span><b>haven</b><small>HOSPITAL OS</small></span></a><div class="label">WORKSPACE</div><nav class="nav"><button data-page="dashboard" class="active">⌂ &nbsp; Overview</button><button data-page="patients">♙ &nbsp; Patients</button><button data-page="doctors">✚ &nbsp; Care team</button><button data-page="appointments">▦ &nbsp; Appointments</button><button data-page="beds">▱ &nbsp; Rooms & beds</button><button data-page="lab">⚗ &nbsp; Lab reports</button><button data-page="billing">▤ &nbsp; Billing</button><button data-page="reports">◷ &nbsp; Reports</button><button data-page="settings">⚙ &nbsp; Settings</button></nav><div class="side-bottom"><b>Alex Morgan</b><span>Hospital administrator · Local demo</span></div></aside><main class="main"><header class="top"><div class="crumb">Haven Hospital <b id="crumb">Overview</b></div><div class="top-actions"><input class="search" id="search" type="search" placeholder="Search records…"><button data-action="theme">◐</button><a class="ghost" href="index.html">Landing page ↗</a></div></header><div class="wrap" id="view"></div></main></div><div id="modal"></div><div id="toast"></div><script>
-(()=>{const key='haven-hospital-workspace-v2';const day=new Date().toISOString().slice(0,10);const seed={patients:[{id:'PT-1048',name:'Mara Ellis',age:34,department:'Cardiology',doctor:'Dr. Nadia Brooks',status:'In care'},{id:'PT-1047',name:'Owen Carter',age:52,department:'Neurology',doctor:'Dr. Julian Park',status:'In care'},{id:'PT-1046',name:'Sofia Bennett',age:27,department:'Orthopedics',doctor:'Dr. Rebecca Lin',status:'Outpatient'},{id:'PT-1045',name:'Ethan Cole',age:41,department:'Ophthalmology',doctor:'Dr. Emon Patel',status:'Outpatient'},{id:'PT-1044',name:'Amira Hayes',age:63,department:'Cardiology',doctor:'Dr. Nadia Brooks',status:'In care'}],doctors:[{name:'Dr. Nadia Brooks',specialty:'Cardiology',status:'On duty'},{name:'Dr. Julian Park',specialty:'Neurology',status:'On duty'},{name:'Dr. Rebecca Lin',specialty:'Orthopedics',status:'On duty'},{name:'Dr. Emon Patel',specialty:'Ophthalmology',status:'On call'}],appointments:[{time:'09:00',patient:'Mara Ellis',doctor:'Dr. Nadia Brooks',dept:'Cardiology',type:'Follow-up',status:'Checked in',date:day},{time:'09:30',patient:'Owen Carter',doctor:'Dr. Julian Park',dept:'Neurology',type:'Consultation',status:'Scheduled',date:day},{time:'10:00',patient:'Sofia Bennett',doctor:'Dr. Rebecca Lin',dept:'Orthopedics',type:'Review',status:'Scheduled',date:day},{time:'10:30',patient:'Ethan Cole',doctor:'Dr. Emon Patel',dept:'Ophthalmology',type:'Eye exam',status:'Scheduled',date:day}],beds:Array.from({length:20},(_,i)=>({id:['A-101','A-102','A-103','A-104','A-105','A-106','A-107','A-108','B-201','B-202','B-203','B-204','C-301','C-302','C-303','C-304','I-501','I-502','E-401','E-402'][i],ward:i<8?'General ward':i<12?'Private room':i<16?'Semi-private':i<18?'ICU':'Emergency',status:[0,1,3,6,8,9,12,14,16,18].includes(i)?'Occupied':[4,10].includes(i)?'Cleaning':'Available',patient:{0:'Amira Hayes',1:'Noah Turner',3:'Theo Miller',6:'Mara Ellis',8:'Owen Carter',9:'Harper James',12:'Leo Ramirez',14:'Sofia Bennett',16:'Mara Ellis',18:'Ethan Cole'}[i]||''})),labs:[{id:'LR-8712',patient:'Mara Ellis',test:'Complete blood count',doctor:'Dr. Nadia Brooks',status:'In progress'},{id:'LR-8711',patient:'Owen Carter',test:'MRI scan',doctor:'Dr. Julian Park',status:'Ready'},{id:'LR-8710',patient:'Amira Hayes',test:'Lipid panel',doctor:'Dr. Nadia Brooks',status:'In progress'}],bills:[{id:'BL-2208',patient:'Mara Ellis',service:'Cardiology consultation',amount:340,status:'Pending'},{id:'BL-2207',patient:'Owen Carter',service:'MRI scan',amount:780,status:'Paid'},{id:'BL-2206',patient:'Sofia Bennett',service:'Orthopedic review',amount:225,status:'Pending'}],activity:['Lab report for Owen Carter is ready','Mara Ellis checked in for Cardiology','Sofia Bennett was registered']};let s;try{s=JSON.parse(localStorage.getItem(key))||seed}catch{s=seed}let page='dashboard',query='';const $=q=>document.querySelector(q),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),save=()=>localStorage.setItem(key,JSON.stringify(s)),id=p=>p+'-'+Math.floor(1000+Math.random()*8999),pill=x=>`<span class="pill ${x==='Paid'||x==='Ready'||x==='Completed'||x==='Available'?'green':x==='Pending'||x==='Cleaning'||x==='In progress'?'orange':x==='On duty'?'green':''}">${esc(x)}</span>`,money=n=>'$'+Number(n||0).toLocaleString('en-US'),toast=t=>{$('#toast').innerHTML=`<div class="toast">✓ &nbsp;${esc(t)}</div>`;setTimeout(()=>$('#toast').innerHTML='',2400)},head=(eyebrow,title,sub,buttons='')=>`<div class="head"><div><p class="overline">${eyebrow}</p><h1>${title}</h1><p>${sub}</p></div><div class="actions">${buttons}</div></div>`,btn=(text,action,primary=false)=>`<button class="btn ${primary?'primary':''}" data-action="${action}">${text}</button>`,table=(cols,rows)=>`<div class="card tablewrap"><table class="table"><thead><tr>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${rows||`<tr><td colspan="${cols.length}"><div class="empty">No records found.</div></td></tr>`}</tbody></table></div>`,searchRows=items=>items.filter(x=>!query||Object.values(x).join(' ').toLowerCase().includes(query.toLowerCase()));function activity(t){s.activity.unshift(t);s.activity=s.activity.slice(0,12);save()}function render(){const names={dashboard:'Overview',patients:'Patients',doctors:'Care team',appointments:'Appointments',beds:'Rooms & beds',lab:'Lab reports',billing:'Billing',reports:'Reports',settings:'Settings'};$('#crumb').textContent=names[page];document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));let html='';if(page==='dashboard'){const occ=s.beds.filter(b=>b.status==='Occupied').length;html=head(new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric'}).format(new Date()).toUpperCase(),'Good morning, Alex','Here is what is happening across your hospital today.',btn('＋ Add patient','patient')+btn('＋ Schedule visit','appointment',true))+`<section class="grid metrics"><article class="metric"><small>Total patients</small><strong>${s.patients.length}</strong><span>+8.2% from last month</span></article><article class="metric"><small>Care team</small><strong>${s.doctors.length}</strong><span>On duty today</span></article><article class="metric"><small>Room occupancy</small><strong>${Math.round(occ/s.beds.length*100)}%</strong><span>${s.beds.filter(b=>b.status==='Available').length} beds available</span></article><article class="metric"><small>Lab reports</small><strong>${s.labs.length}</strong><span>${s.labs.filter(l=>l.status!=='Ready').length} in progress</span></article></section><section class="grid rows"><article class="card"><div class="cardhead"><div><h2>Today’s appointments</h2><div class="caption">The next visits on the shared schedule</div></div><button class="link" data-page="appointments">View all →</button></div>${s.appointments.filter(a=>a.date===day&&a.status!=='Completed').slice(0,4).map(a=>`<div class="visit"><span class="avatar">${a.patient.split(' ').map(x=>x[0]).join('')}</span><span><b>${esc(a.patient)}</b><small>${esc(a.dept)} · ${esc(a.doctor)}</small></span><time>${esc(a.time)}</time></div>`).join('')||'<div class="empty">No visits scheduled today.</div>'}</article><article class="card"><div class="cardhead"><div><h2>Room availability</h2><div class="caption">Sample beds across all wards</div></div><button class="link" data-page="beds">Details →</button></div>${['Occupied','Available','Cleaning'].map((x,i)=>{let n=s.beds.filter(b=>b.status===x).length;return `<div class="barline">${x}<span><i style="width:${Math.max(8,n/s.beds.length*100)}%"></i></span><b>${n}</b></div>`}).join('')}</article></section><section class="grid rows"><article class="card"><div class="cardhead"><div><h2>Recent activity</h2><div class="caption">Updates in this browser workspace</div></div></div>${s.activity.slice(0,5).map((a,i)=>`<div class="feed">✦ &nbsp;${esc(a)}<small>${i?'Earlier today':'Just now'}</small></div>`).join('')}</article><article class="card"><h2>Quick actions</h2><div class="caption">Common tasks</div><div class="actions" style="flex-wrap:wrap;margin-top:15px">${btn('Add patient','patient')}${btn('Book appointment','appointment')}${btn('New lab request','lab')}${btn('Add charge','bill')}</div></article></section>`}else if(page==='patients'){html=head('PATIENT SERVICES','Patients','Search and manage patient records.',btn('＋ Add patient','patient',true))+`<div class="toolbar"><input class="filter" data-search placeholder="Search patients…" value="${esc(query)}"><span class="caption">${s.patients.length} records · local demo</span></div>`+table([['Patient'],['Patient ID'],['Age'],['Department'],['Clinician'],['Status']],searchRows(s.patients).map(p=>`<tr><td><b>${esc(p.name)}</b></td><td>${esc(p.id)}</td><td>${p.age}</td><td>${esc(p.department)}</td><td>${esc(p.doctor)}</td><td>${pill(p.status)}</td></tr>`).join(''))}else if(page==='doctors'){html=head('PEOPLE & CARE','Care team','Clinicians, specialties, and duty status.',btn('＋ Add clinician','doctor',true))+`<div class="toolbar"><input class="filter" data-search placeholder="Search care team…" value="${esc(query)}"></div>`+table([['Clinician'],['Specialty'],['Status']],searchRows(s.doctors).map(d=>`<tr><td><b>${esc(d.name)}</b></td><td>${esc(d.specialty)}</td><td>${pill(d.status)}</td></tr>`).join(''))}else if(page==='appointments'){html=head('SCHEDULING','Appointments','Visits and clinician assignments.',btn('＋ Schedule appointment','appointment',true))+`<div class="toolbar"><input class="filter" data-search placeholder="Search schedule…" value="${esc(query)}"></div>`+table([['Date'],['Time'],['Patient'],['Clinician'],['Department'],['Status'],['Action']],searchRows(s.appointments).map((a,i)=>`<tr><td>${esc(a.date)}</td><td><b>${esc(a.time)}</b></td><td>${esc(a.patient)}</td><td>${esc(a.doctor)}</td><td>${esc(a.dept)}</td><td>${pill(a.status)}</td><td>${a.status==='Completed'?'Done':`<button class="rowbtn" data-action="complete" data-i="${i}">Complete</button>`}</td></tr>`).join(''))}else if(page==='beds'){html=head('FACILITIES','Rooms & beds','Assign available beds and update room status.',btn('＋ Assign a bed','bed',true))+`<div class="grid beds">${s.beds.map((b,i)=>`<div class="bed ${b.status.toLowerCase()}"><b>${esc(b.id)}</b>${pill(b.status)}<small>${esc(b.ward)}${b.patient?' · '+esc(b.patient):''}</small>${b.status==='Available'?`<button data-action="bed" data-i="${i}">Assign patient →</button>`:b.status==='Occupied'?`<button data-action="release" data-i="${i}">Release bed →</button>`:`<button data-action="bedready" data-i="${i}">Mark ready →</button>`}</div>`).join('')}</div>`}else if(page==='lab'){html=head('DIAGNOSTICS','Lab reports','Track requests and review-ready reports.',btn('＋ New lab request','lab',true))+`<div class="toolbar"><input class="filter" data-search placeholder="Search lab reports…" value="${esc(query)}"></div>`+table([['Report ID'],['Patient'],['Test'],['Clinician'],['Status'],['Action']],searchRows(s.labs).map((l,i)=>`<tr><td><b>${esc(l.id)}</b></td><td>${esc(l.patient)}</td><td>${esc(l.test)}</td><td>${esc(l.doctor)}</td><td>${pill(l.status)}</td><td>${l.status==='Ready'?'Ready':`<button class="rowbtn" data-action="labready" data-i="${i}">Mark ready</button>`}</td></tr>`).join(''))}else if(page==='billing'){let out=s.bills.filter(b=>b.status==='Pending').reduce((a,b)=>a+b.amount,0),paid=s.bills.filter(b=>b.status==='Paid').reduce((a,b)=>a+b.amount,0);html=head('REVENUE CYCLE','Billing & transactions','Example charges and payment status.',btn('＋ Add charge','bill',true))+`<section class="grid metrics"><article class="metric"><small>Outstanding</small><strong>${money(out)}</strong></article><article class="metric"><small>Collected</small><strong>${money(paid)}</strong></article><article class="metric"><small>Transactions</small><strong>${s.bills.length}</strong></article><article class="metric"><small>Local records</small><strong>100%</strong><span>Saved on this device</span></article></section>`+table([['Transaction'],['Patient'],['Service'],['Amount'],['Status'],['Action']],searchRows(s.bills).map((b,i)=>`<tr><td><b>${esc(b.id)}</b></td><td>${esc(b.patient)}</td><td>${esc(b.service)}</td><td>${money(b.amount)}</td><td>${pill(b.status)}</td><td>${b.status==='Paid'?'Recorded':`<button class="rowbtn" data-action="paid" data-i="${i}">Record payment</button>`}</td></tr>`).join(''))}else if(page==='reports'){html=head('INSIGHTS','Reports & insights','A sample snapshot of hospital activity.',btn('Download CSV','export'))+`<section class="grid metrics"><article class="metric"><small>Patient visits</small><strong>248</strong><span>Illustrative sample</span></article><article class="metric"><small>Avg. wait time</small><strong>18 min</strong><span>Illustrative sample</span></article><article class="metric"><small>Bed occupancy</small><strong>${Math.round(s.beds.filter(b=>b.status==='Occupied').length/s.beds.length*100)}%</strong><span>Based on sample beds</span></article><article class="metric"><small>Lab reports</small><strong>${s.labs.length}</strong><span>Current workspace</span></article></section><article class="card"><h2>Department activity</h2>${['Cardiology','Neurology','Orthopedics','Ophthalmology'].map((d,i)=>`<div class="barline">${d}<span><i style="width:${[84,70,58,42][i]}%"></i></span><b>${[31,24,19,14][i]}</b></div>`).join('')}</article>`}else{html=head('WORKSPACE','Settings','Appearance and local data controls.',btn('Save profile','save',true))+`<article class="card"><h2>Hospital profile</h2><div class="formgrid" style="margin-top:15px"><div class="field"><label>Hospital name</label><input id="hospitalName" value="Haven Hospital"></div><div class="field"><label>Administrator</label><input value="Alex Morgan"></div></div><div style="margin-top:20px"><button class="btn" data-action="theme">Switch color theme</button><button class="btn" data-action="backup">Download workspace backup</button></div><p class="caption" style="margin-top:15px">This is a local demo. Do not enter real patient information.</p></article>`}$('#view').innerHTML=html+`<div class="footer"><span>Haven Hospital OS · Sample workspace</span><span>Changes saved in this browser</span></div>`;document.querySelectorAll('[data-search]').forEach(i=>i.addEventListener('input',e=>{query=e.target.value;let pos=e.target.selectionStart;render();let n=document.querySelector('[data-search]');n.focus();n.setSelectionRange(pos,pos)}))}function modal(title,fields,action){$('#modal').innerHTML=`<div class="modalback"><form class="modal" data-submit="${action}"><h2>${title}</h2><p>Fictional sample workspace record. Changes stay in this browser.</p><div class="formgrid">${fields.map(f=>`<div class="field ${f.full?'full':''}"><label>${esc(f.label)}</label>${f.options?`<select name="${f.name}">${f.options.map(x=>`<option>${esc(x)}</option>`).join('')}</select>`:`<input name="${f.name}" type="${f.type||'text'}" ${f.value?'value="'+esc(f.value)+'"':''} required>`}</div>`).join('')}</div><div class="modalactions"><button type="button" class="btn" data-action="close">Cancel</button><button class="btn primary">Save</button></div></form></div>`}document.addEventListener('click',e=>{let nav=e.target.closest('[data-page]');if(nav){page=nav.dataset.page;query='';render();return}let b=e.target.closest('[data-action]');if(!b)return;let i=Number(b.dataset.i);if(b.dataset.action==='patient')modal('Add a patient',[{label:'Full name',name:'name'},{label:'Age',name:'age',type:'number'},{label:'Department',name:'department',options:['Cardiology','Neurology','Orthopedics','Ophthalmology','General Medicine']},{label:'Clinician',name:'doctor',options:s.doctors.map(x=>x.name)},{label:'Status',name:'status',options:['Outpatient','In care']}],'patient');if(b.dataset.action==='doctor')modal('Add clinician',[{label:'Name',name:'name'},{label:'Specialty',name:'specialty'},{label:'Duty status',name:'status',options:['On duty','On call','Off duty']}],'doctor');if(b.dataset.action==='appointment')modal('Schedule appointment',[{label:'Patient',name:'patient',options:s.patients.map(x=>x.name)},{label:'Clinician',name:'doctor',options:s.doctors.map(x=>x.name)},{label:'Department',name:'dept',options:['Cardiology','Neurology','Orthopedics','Ophthalmology','General Medicine']},{label:'Visit type',name:'type',options:['Consultation','Follow-up','Review']},{label:'Date',name:'date',type:'date',value:day},{label:'Time',name:'time',type:'time',value:'16:00'}],'appointment');if(b.dataset.action==='lab')modal('New lab request',[{label:'Patient',name:'patient',options:s.patients.map(x=>x.name)},{label:'Test',name:'test',options:['Complete blood count','Lipid panel','MRI scan','X-ray','Electrocardiogram']},{label:'Clinician',name:'doctor',options:s.doctors.map(x=>x.name)}],'lab');if(b.dataset.action==='bill')modal('Add patient charge',[{label:'Patient',name:'patient',options:s.patients.map(x=>x.name)},{label:'Service',name:'service'},{label:'Amount',name:'amount',type:'number'}],'bill');if(b.dataset.action==='bed'){let bed=s.beds[i]||s.beds.find(x=>x.status==='Available');if(!bed)return toast('No beds available');if(bed.status==='Available'){modal('Assign bed '+bed.id,[{label:'Patient',name:'patient',options:s.patients.map(x=>x.name)}],'bed');$('#modal form').dataset.bed=bed.id}}if(b.dataset.action==='close')$('#modal').innerHTML='';if(b.dataset.action==='complete'){s.appointments[i].status='Completed';activity('Appointment for '+s.appointments[i].patient+' marked complete');save();render();toast('Appointment marked complete')}if(b.dataset.action==='release'){s.beds[i].status='Cleaning';s.beds[i].patient='';save();render();toast('Bed moved to cleaning')}if(b.dataset.action==='bedready'){s.beds[i].status='Available';save();render();toast('Bed is available')}if(b.dataset.action==='labready'){s.labs[i].status='Ready';activity('Lab report for '+s.labs[i].patient+' is ready');render();toast('Report marked ready')}if(b.dataset.action==='paid'){s.bills[i].status='Paid';activity('Payment recorded for '+s.bills[i].patient);render();toast('Payment recorded')}if(b.dataset.action==='theme'){document.body.classList.toggle('dark');localStorage.setItem(key,JSON.stringify(s));}if(b.dataset.action==='backup'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s,null,2)],{type:'application/json'}));a.download='haven-workspace-backup.json';a.click();URL.revokeObjectURL(a.href)}if(b.dataset.action==='save'){let n=$('#hospitalName').value;toast(n+' profile saved')}});document.addEventListener('submit',e=>{let f=e.target.closest('[data-submit]');if(!f)return;e.preventDefault();let d=Object.fromEntries(new FormData(f));switch(f.dataset.submit){case'patient':s.patients.unshift({id:id('PT'),name:d.name,age:Number(d.age),department:d.department,doctor:d.doctor,status:d.status});activity('New patient '+d.name+' registered');page='patients';break;case'doctor':s.doctors.unshift({name:d.name,specialty:d.specialty,status:d.status});activity('Clinician '+d.name+' added');page='doctors';break;case'appointment':s.appointments.push({...d,status:'Scheduled'});activity('Appointment scheduled for '+d.patient);page='appointments';break;case'lab':s.labs.unshift({id:id('LR'),...d,status:'In progress'});activity('Lab request created for '+d.patient);page='lab';break;case'bill':s.bills.unshift({id:id('BL'),...d,amount:Number(d.amount),status:'Pending'});activity('Charge added for '+d.patient);page='billing';break;case'bed':let bed=s.beds.find(x=>x.id===f.dataset.bed);if(bed){bed.status='Occupied';bed.patient=d.patient;activity(d.patient+' assigned to '+bed.id)}page='beds';break}save();$('#modal').innerHTML='';render();toast('Workspace updated')});$('#search').addEventListener('input',e=>{query=e.target.value;if(page==='dashboard')page='patients';render()});render()})();
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0c10">
+  <title>havenOS · Interactive Hospital Workspace</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap');
+    :root {
+      --bg: #0a0c10;
+      --bg-elev: #11141c;
+      --bg-card: #141822;
+      --bg-card-2: #191f2d;
+      --bg-glass: rgba(17, 20, 28, 0.84);
+      --border: rgba(255, 255, 255, 0.085);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --ink: #f4f6fb;
+      --ink-2: #b4bccb;
+      --muted: #7e889b;
+      --gold: #e6b94c;
+      --gold-hover: #f2ca68;
+      --gold-ink: #16130a;
+      --gold-soft: rgba(230, 185, 76, 0.13);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.13);
+      --orange: #f97316;
+      --coral-soft: rgba(249, 115, 22, 0.13);
+      --magenta: #ec4899;
+      --magenta-soft: rgba(236, 72, 153, 0.13);
+      --violet: #a78bfa;
+      --violet-soft: rgba(167, 139, 250, 0.14);
+      --cyan: #38bdf8;
+      --cyan-soft: rgba(56, 189, 248, 0.13);
+      --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    body.light-mode {
+      --bg: #f5f7fb;
+      --bg-elev: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-2: #f1f4f9;
+      --bg-glass: rgba(255, 255, 255, 0.88);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.17);
+      --ink: #0f172a;
+      --ink-2: #475569;
+      --muted: #64748b;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 13.5px/1.55 var(--font);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* Dashed Badges & Pills */
+    .dash-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      border: 1px dashed var(--border-strong);
+      color: var(--ink-2);
+    }
+    .dash-badge.emerald { border-color: rgba(52,211,153,0.5); color: var(--emerald); background: var(--emerald-soft); }
+    .dash-badge.gold { border-color: rgba(230,185,76,0.5); color: var(--gold); background: var(--gold-soft); }
+    .dash-badge.coral { border-color: rgba(249,115,22,0.5); color: var(--orange); background: var(--coral-soft); }
+    .dash-badge.magenta { border-color: rgba(236,72,153,0.5); color: var(--magenta); background: var(--magenta-soft); }
+    .dash-badge.violet { border-color: rgba(167,139,250,0.5); color: var(--violet); background: var(--violet-soft); }
+    .dash-badge.cyan { border-color: rgba(56,189,248,0.5); color: var(--cyan); background: var(--cyan-soft); }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.06);
+      color: var(--ink-2);
+      white-space: nowrap;
+    }
+    .status-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+    .status-pill.emerald { background: var(--emerald-soft); color: var(--emerald); }
+    .status-pill.coral { background: var(--coral-soft); color: var(--orange); }
+    .status-pill.cyan { background: var(--cyan-soft); color: var(--cyan); }
+    .status-pill.magenta { background: var(--magenta-soft); color: var(--magenta); }
+    .status-pill.gold { background: var(--gold-soft); color: var(--gold); }
+    .status-pill.violet { background: var(--violet-soft); color: var(--violet); }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card-2);
+      color: var(--ink);
+      transition: transform 0.14s, background 0.14s, border-color 0.14s;
+      white-space: nowrap;
+    }
+    .pill-btn:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.28); }
+    .pill-btn.gold { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
+    .pill-btn.gold:hover { background: var(--gold-hover); }
+    .pill-btn.sm { padding: 5px 11px; font-size: 11.5px; }
+    .pill-btn.ghost { background: transparent; border-color: var(--border); color: var(--ink-2); }
+
+    /* ROLE PICKER SCREEN (?pick=1) */
+    .picker-screen {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 18% 15%, rgba(167,139,250,0.16), transparent 42%),
+        radial-gradient(circle at 82% 22%, rgba(52,211,153,0.12), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(56,189,248,0.10), transparent 45%),
+        var(--bg);
+      padding-bottom: 60px;
+    }
+    .picker-top {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.03em;
+    }
+    .brand-mark i {
+      font-style: normal;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      border: 1.5px solid rgba(167,139,250,0.55);
+      background: rgba(167,139,250,0.14);
+      color: var(--violet);
+      display: grid;
+      place-items: center;
+    }
+    .brand-mark span { color: var(--gold); }
+    .picker-wrap {
+      max-width: 1180px;
+      margin: 22px auto 0;
+      padding: 0 24px;
+    }
+    .picker-wrap h1 {
+      margin: 10px 0 8px;
+      font-size: clamp(28px, 3.8vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+    }
+    .picker-wrap > p { margin: 0 0 28px; color: var(--ink-2); font-size: 15px; max-width: 600px; }
+    .picker-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .persona-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 16px;
+      padding: 18px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+    }
+    .persona-card:hover { transform: translateY(-3px); border-color: var(--border-strong); box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+    .persona-top { display: flex; align-items: center; justify-content: space-between; }
+    .persona-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+    }
+    .mini-bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 16px; opacity: 0.7; }
+    .mini-bars i { width: 3px; border-radius: 2px; background: currentColor; display: block; }
+    .persona-card h3 { margin: 0; font-size: 15px; font-weight: 700; }
+    .persona-card p { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+    .persona-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--gold);
+    }
+    .persona-avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      font-size: 10px;
+      color: var(--ink-2);
+    }
+
+    /* WORKSPACE SHELL */
+    .ws-shell { display: flex; min-height: 100vh; }
+    .ws-side {
+      width: 236px;
+      flex: none;
+      background: var(--bg-elev);
+      border-right: 1px solid var(--border);
+      padding: 18px 12px 90px;
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      inset: 0 auto 0 0;
+      z-index: 30;
+      transition: transform 0.22s ease;
+    }
+    .ws-shell.collapsed .ws-side { transform: translateX(-100%); }
+    .ws-shell.collapsed .ws-main { margin-left: 0; }
+    .ws-nav-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      padding: 16px 12px 6px;
+      text-transform: uppercase;
+    }
+    .ws-nav { display: grid; gap: 3px; }
+    .ws-nav button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-2);
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      transition: background 0.14s, color 0.14s;
+    }
+    .ws-nav button:hover { background: rgba(255,255,255,0.05); color: var(--ink); }
+    .ws-nav button.active { background: var(--gold-soft); color: var(--gold); font-weight: 700; }
+    .ws-nav .cnt {
+      margin-left: auto;
+      font-size: 10.5px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      color: var(--muted);
+    }
+    .ws-side-foot {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      gap: 6px;
+    }
+
+    .ws-main {
+      flex: 1;
+      margin-left: 236px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      transition: margin-left 0.22s ease;
+      padding-bottom: 100px;
+    }
+
+    /* TOP WORKSPACE BAR */
+    .ws-topbar {
+      height: 60px;
+      padding: 0 22px;
+      background: var(--bg-glass);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ws-top-left, .ws-top-right { display: flex; align-items: center; gap: 10px; }
+    .icon-btn {
+      width: 33px;
+      height: 33px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: grid;
+      place-items: center;
+      color: var(--ink-2);
+      position: relative;
+    }
+    .icon-btn:hover { border-color: var(--border-strong); color: var(--ink); }
+    .notif-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      min-width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background: var(--orange);
+      color: #fff;
+      font-size: 9.5px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      padding: 0 4px;
+    }
+    .crumb { font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 7px; }
+    .crumb strong { color: var(--ink); }
+    .role-select {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      color: var(--ink);
+      outline: none;
+    }
+    .api-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .api-pill i { width: 6px; height: 6px; border-radius: 50%; background: var(--emerald); display: block; }
+    .search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 11px;
+      width: 210px;
+    }
+    .search-wrap input { border: 0; background: transparent; outline: none; width: 100%; font-size: 12px; }
+    .search-wrap kbd {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 4px;
+      white-space: nowrap;
+    }
+
+    /* MAIN CONTENT */
+    .ws-wrap { max-width: 1320px; width: 100%; margin: 0 auto; padding: 24px 24px 32px; }
+    .greeting-banner {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 16px;
+      padding: 20px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .greeting-banner h1 { margin: 4px 0 4px; font-size: 22px; font-weight: 800; letter-spacing: -0.03em; }
+    .greeting-banner p { margin: 0; font-size: 12.5px; color: var(--muted); }
+    .grid { display: grid; gap: 14px; }
+    .g-2 { grid-template-columns: 1.35fr 0.65fr; }
+    .g-4 { grid-template-columns: repeat(4, 1fr); }
+    .g-split { grid-template-columns: 1.45fr 0.85fr; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .card-head h2 { margin: 0; font-size: 14.5px; font-weight: 700; }
+    .card-head small { display: block; font-size: 11.5px; color: var(--muted); }
+
+    /* Briefing rows */
+    .brief-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .brief-row:first-of-type { border-top: 0; padding-top: 2px; }
+    .brief-left { display: flex; align-items: center; gap: 10px; }
+
+    /* Highlight Occupancy Card */
+    .highlight-metric {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: radial-gradient(circle at 85% 15%, rgba(52,211,153,0.14), transparent 55%), var(--bg-card);
+    }
+    .big-num { font-size: 38px; font-weight: 800; letter-spacing: -0.04em; color: var(--emerald); line-height: 1.05; margin: 10px 0 4px; }
+
+    /* KPI Row */
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 15px 16px;
+    }
+    .kpi-card.c-emerald { border-top-color: var(--emerald); }
+    .kpi-card.c-coral { border-top-color: var(--orange); }
+    .kpi-card.c-cyan { border-top-color: var(--cyan); }
+    .kpi-card.c-violet { border-top-color: var(--violet); }
+    .kpi-card small { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; }
+    .kpi-card strong { display: block; font-size: 26px; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 2px; }
+    .kpi-card span { font-size: 11.5px; color: var(--ink-2); }
+
+    /* Tables */
+    .table-card { padding: 0; overflow: hidden; }
+    .table-toolbar {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .fpill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .fpill.active { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; }
+    th {
+      text-align: left;
+      padding: 11px 16px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: rgba(255,255,255,0.02);
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--ink-2);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: rgba(255,255,255,0.025); }
+    td strong { color: var(--ink); }
+    .mini-4-counts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .mini-box {
+      padding: 10px;
+      border-radius: 10px;
+      background: var(--bg-elev);
+      border: 1px dashed var(--border-strong);
+      text-align: center;
+    }
+    .mini-box strong { display: block; font-size: 16px; }
+    .mini-box small { font-size: 10.5px; color: var(--muted); }
+
+    /* Bed Board */
+    .bed-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+    .bed-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .bed-card.occupied { border-color: rgba(56,189,248,0.35); background: linear-gradient(180deg, rgba(56,189,248,0.07), var(--bg-card)); }
+    .bed-card.cleaning { border-color: rgba(249,115,22,0.4); border-style: dashed; background: linear-gradient(180deg, rgba(249,115,22,0.08), var(--bg-card)); }
+    .bed-card.available { border-color: rgba(52,211,153,0.35); }
+
+    /* Floating Bottom Dock */
+    .bottom-dock {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      z-index: 45;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(17, 20, 28, 0.88);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+    }
+    body.light-mode .bottom-dock { background: rgba(255,255,255,0.92); }
+    .dock-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 17px;
+      display: grid;
+      place-items: center;
+      position: relative;
+      transition: transform 0.14s, background 0.14s, color 0.14s;
+    }
+    .dock-btn:hover { transform: translateY(-2px); background: rgba(255,255,255,0.07); color: var(--ink); }
+    .dock-btn.active { background: var(--gold-soft); border-color: rgba(230,185,76,0.45); color: var(--gold); }
+
+    /* Floating Purple Orb FAB */
+    .orb-fab {
+      position: fixed;
+      right: 22px;
+      bottom: 18px;
+      z-index: 46;
+      width: 56px;
+      height: 56px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(167,139,250,0.65);
+      background: radial-gradient(circle at 35% 35%, #a78bfa, #4c1d95 72%, #1e1b4b);
+      box-shadow: 0 0 28px rgba(167,139,250,0.45);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 20px;
+      transition: transform 0.16s;
+    }
+    .orb-fab:hover { transform: scale(1.06); }
+    .orb-fab-badge {
+      position: absolute;
+      top: -3px;
+      right: -3px;
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--gold-ink);
+      font-size: 11px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+
+    /* Orb Slide-Over Drawer */
+    .orb-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(400px, 100vw);
+      background: var(--bg-elev);
+      border-left: 1px solid rgba(167,139,250,0.35);
+      z-index: 60;
+      display: flex;
+      flex-direction: column;
+      padding: 18px;
+      transform: translateX(100%);
+      transition: transform 0.22s ease;
+      box-shadow: -20px 0 60px rgba(0,0,0,0.5);
+    }
+    .orb-drawer.open { transform: translateX(0); }
+    .orb-messages {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 12px 0;
+      padding-right: 4px;
+    }
+    .orb-msg {
+      padding: 11px 13px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+    .orb-msg.user { align-self: flex-end; background: var(--violet-soft); border-color: rgba(167,139,250,0.4); color: var(--ink); }
+    .seg-bar {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-bar button {
+      border: 0;
+      background: transparent;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .seg-bar button.active { background: var(--violet); color: #120d1f; }
+
+    /* Modals & Toasts */
+    .modal-back {
+      position: fixed;
+      inset: 0;
+      background: rgba(5,7,11,0.72);
+      backdrop-filter: blur(5px);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      z-index: 70;
+    }
+    .modal-box {
+      width: min(460px, 100%);
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+    .field { display: grid; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 11px; font-weight: 600; color: var(--ink-2); }
+    .field input, .field select {
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      outline: none;
+    }
+    .toast-box {
+      position: fixed;
+      right: 22px;
+      bottom: 88px;
+      z-index: 75;
+      background: var(--bg-card-2);
+      border: 1px solid var(--emerald);
+      color: var(--ink);
+      padding: 10px 15px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    }
+
+    /* Bar visual */
+    .bar-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 12.5px; }
+    .bar-track { flex: 1; height: 7px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden; }
+    .bar-track i { display: block; height: 100%; border-radius: 999px; background: var(--gold); }
+
+    @media (max-width: 1050px) {
+      .picker-grid { grid-template-columns: repeat(2, 1fr); }
+      .g-2, .g-split { grid-template-columns: 1fr; }
+      .g-4 { grid-template-columns: repeat(2, 1fr); }
+      .bed-grid { grid-template-columns: repeat(3, 1fr); }
+      .api-pill, .search-wrap { display: none; }
+    }
+    @media (max-width: 720px) {
+      .ws-side { transform: translateX(-100%); }
+      .ws-shell.mobile-open .ws-side { transform: translateX(0); }
+      .ws-main { margin-left: 0; }
+      .picker-grid, .g-4, .bed-grid, .form-grid { grid-template-columns: 1fr; }
+      .mini-4-counts { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div id="appRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toastRoot"></div>
+
+  <script>
+  (() => {
+    const STORAGE_KEY = 'haven-hospital-os-invoiceos-v1';
+    const day = new Date().toISOString().slice(0, 10);
+    const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const money = n => '$' + Number(n || 0).toLocaleString('en-US');
+    const uid = p => p + '-' + Math.floor(1000 + Math.random() * 8999);
+
+    const PERSONAS = [
+      { id: 'director', name: 'Medical Director', person: 'Dr. Alex Morgan', avatar: 'AM', color: '#e6b94c', icon: '✦', desc: 'Hospital-wide census, urgent lab sign-offs, and ward occupancy.', opens: 'Overview', page: 'dashboard' },
+      { id: 'admin', name: 'Hospital Admin', person: 'Elena Rostova', avatar: 'ER', color: '#34d399', icon: '⊞', desc: 'Daily operations, staffing roster, backups, and billing health.', opens: 'Overview', page: 'dashboard' },
+      { id: 'frontdesk', name: 'Front Desk', person: 'Priya Nair', avatar: 'PN', color: '#38bdf8', icon: '▦', desc: 'Patient arrivals, new registrations, and appointment check-ins.', opens: 'Appointments', page: 'appointments' },
+      { id: 'nurse', name: 'Charge Nurse', person: 'Marcus Vance', avatar: 'MV', color: '#f97316', icon: '▱', desc: 'Live 20-bed ward board, admissions, and cleaning turnovers.', opens: 'Rooms & Beds', page: 'beds' },
+      { id: 'clinician', name: 'Attending Clinician', person: 'Dr. Nadia Brooks', avatar: 'NB', color: '#a78bfa', icon: '✚', desc: 'Assigned patient charts, visit completion, and lab orders.', opens: 'Patients', page: 'patients' },
+      { id: 'lab', name: 'Lab Director', person: 'Dr. Julian Park', avatar: 'JP', color: '#ec4899', icon: '⚗', desc: 'Diagnostics queue, priority tests, and marking reports ready.', opens: 'Lab Reports', page: 'lab' },
+      { id: 'billing', name: 'Billing Manager', person: 'Samira Chen', avatar: 'SC', color: '#e6b94c', icon: '▤', desc: 'Patient charges, pending ledger items, and payment recording.', opens: 'Billing', page: 'billing' },
+      { id: 'portal', name: 'Patient / Family', person: 'Mara Ellis', avatar: 'ME', color: '#34d399', icon: '♙', desc: 'Transparent view of hospital insights and sample visit flow.', opens: 'Reports', page: 'reports' }
+    ];
+
+    const SEED = {
+      patients: [
+        { id: 'PT-1048', name: 'Mara Ellis', age: 34, department: 'Cardiology', doctor: 'Dr. Nadia Brooks', status: 'In care' },
+        { id: 'PT-1047', name: 'Owen Carter', age: 52, department: 'Neurology', doctor: 'Dr. Julian Park', status: 'In care' },
+        { id: 'PT-1046', name: 'Sofia Bennett', age: 27, department: 'Orthopedics', doctor: 'Dr. Rebecca Lin', status: 'Outpatient' },
+        { id: 'PT-1045', name: 'Ethan Cole', age: 41, department: 'Ophthalmology', doctor: 'Dr. Emon Patel', status: 'Outpatient' },
+        { id: 'PT-1044', name: 'Amira Hayes', age: 63, department: 'Cardiology', doctor: 'Dr. Nadia Brooks', status: 'In care' }
+      ],
+      doctors: [
+        { name: 'Dr. Nadia Brooks', specialty: 'Cardiology', status: 'On duty' },
+        { name: 'Dr. Julian Park', specialty: 'Neurology', status: 'On duty' },
+        { name: 'Dr. Rebecca Lin', specialty: 'Orthopedics', status: 'On duty' },
+        { name: 'Dr. Emon Patel', specialty: 'Ophthalmology', status: 'On call' }
+      ],
+      appointments: [
+        { time: '09:00', patient: 'Mara Ellis', doctor: 'Dr. Nadia Brooks', dept: 'Cardiology', type: 'Follow-up', status: 'Checked in', date: day },
+        { time: '09:30', patient: 'Owen Carter', doctor: 'Dr. Julian Park', dept: 'Neurology', type: 'Consultation', status: 'Scheduled', date: day },
+        { time: '10:00', patient: 'Sofia Bennett', doctor: 'Dr. Rebecca Lin', dept: 'Orthopedics', type: 'Review', status: 'Scheduled', date: day },
+        { time: '10:30', patient: 'Ethan Cole', doctor: 'Dr. Emon Patel', dept: 'Ophthalmology', type: 'Eye exam', status: 'Scheduled', date: day }
+      ],
+      beds: Array.from({ length: 20 }, (_, i) => ({
+        id: ['A-101','A-102','A-103','A-104','A-105','A-106','A-107','A-108','B-201','B-202','B-203','B-204','C-301','C-302','C-303','C-304','I-501','I-502','E-401','E-402'][i],
+        ward: i < 8 ? 'General ward' : i < 12 ? 'Private room' : i < 16 ? 'Semi-private' : i < 18 ? 'ICU' : 'Emergency',
+        status: [0,1,3,6,8,9,12,14,16,18].includes(i) ? 'Occupied' : [4,10].includes(i) ? 'Cleaning' : 'Available',
+        patient: { 0:'Amira Hayes', 1:'Noah Turner', 3:'Theo Miller', 6:'Mara Ellis', 8:'Owen Carter', 9:'Harper James', 12:'Leo Ramirez', 14:'Sofia Bennett', 16:'Mara Ellis', 18:'Ethan Cole' }[i] || ''
+      })),
+      labs: [
+        { id: 'LR-8712', patient: 'Mara Ellis', test: 'Complete blood count', doctor: 'Dr. Nadia Brooks', status: 'In progress' },
+        { id: 'LR-8711', patient: 'Owen Carter', test: 'MRI scan', doctor: 'Dr. Julian Park', status: 'Ready' },
+        { id: 'LR-8710', patient: 'Amira Hayes', test: 'Lipid panel', doctor: 'Dr. Nadia Brooks', status: 'In progress' }
+      ],
+      bills: [
+        { id: 'BL-2208', patient: 'Mara Ellis', service: 'Cardiology consultation', amount: 340, status: 'Pending' },
+        { id: 'BL-2207', patient: 'Owen Carter', service: 'MRI scan', amount: 780, status: 'Paid' },
+        { id: 'BL-2206', patient: 'Sofia Bennett', service: 'Orthopedic review', amount: 225, status: 'Pending' }
+      ],
+      activity: [
+        'Lab report LR-8711 for Owen Carter marked Ready',
+        'Mara Ellis checked in for Cardiology (09:00)',
+        'Bed A-105 moved to Cleaning after discharge'
+      ],
+      completedChecklist: ['open']
+    };
+
+    let s;
+    try { s = JSON.parse(localStorage.getItem(STORAGE_KEY)) || JSON.parse(JSON.stringify(SEED)); } catch { s = JSON.parse(JSON.stringify(SEED)); }
+    if (!Array.isArray(s.completedChecklist)) s.completedChecklist = ['open'];
+    const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); } catch {} };
+
+    const params = new URLSearchParams(window.location.search);
+    let showPicker = params.get('pick') === '1';
+    let roleId = params.get('role') || 'director';
+    let page = params.get('page') || 'dashboard';
+    let query = '';
+    let statusFilter = 'All';
+    let wardFilter = 'All';
+    let sidebarCollapsed = false;
+    let orbOpen = false;
+    let orbMode = 'ask';
+    let orbModel = 'Orb default';
+    let orbHistory = [{ from: 'orb', text: 'Hi! I’m the Haven Orb. Ask about open beds, pending labs, or billing — or switch to Do / Go to jump straight to a screen.' }];
+
+    const CHECKLIST_ITEMS = [
+      ['open', 'Explore the Overview briefing'],
+      ['role', 'Switch hospital persona'],
+      ['patient', 'Add a sample patient'],
+      ['appointment', 'Schedule or complete a visit'],
+      ['bed', 'Assign or release a ward bed'],
+      ['lab', 'Mark a lab report Ready'],
+      ['bill', 'Record a patient payment'],
+      ['orb', 'Ask the floating Orb assistant'],
+      ['export', 'Export CSV or workspace backup']
+    ];
+
+    function markCheck(key) {
+      if (!s.completedChecklist.includes(key)) {
+        s.completedChecklist.push(key);
+        save();
+      }
+    }
+    function addActivity(msg) {
+      s.activity.unshift(msg);
+      s.activity = s.activity.slice(0, 14);
+      save();
+    }
+    function toast(msg) {
+      const r = document.getElementById('toastRoot');
+      r.innerHTML = `<div class="toast-box">✓ &nbsp;${esc(msg)}</div>`;
+      setTimeout(() => { r.innerHTML = ''; }, 2600);
+    }
+    function statusBadge(x) {
+      const map = {
+        'Paid': 'emerald', 'Ready': 'emerald', 'Completed': 'emerald', 'Available': 'emerald', 'On duty': 'emerald',
+        'Checked in': 'cyan', 'In care': 'cyan', 'Occupied': 'cyan',
+        'Pending': 'coral', 'Cleaning': 'coral', 'In progress': 'coral',
+        'Scheduled': 'violet', 'On call': 'gold', 'Outpatient': 'gold'
+      };
+      return `<span class="status-pill ${map[x] || ''}">${esc(x)}</span>`;
+    }
+    function filtered(items) {
+      return items.filter(it => {
+        const matchQ = !query || Object.values(it).join(' ').toLowerCase().includes(query.toLowerCase());
+        const matchS = statusFilter === 'All' || it.status === statusFilter;
+        return matchQ && matchS;
+      });
+    }
+
+    function renderPicker() {
+      document.getElementById('appRoot').innerHTML = `
+        <div class="picker-screen">
+          <div class="picker-top">
+            <a class="brand-mark" href="index.html"><i>✳</i><span>haven</span>OS</a>
+            <div style="display:flex;gap:10px;align-items:center">
+              <button class="icon-btn" data-act="theme" title="Toggle theme">◐</button>
+              <a class="pill-btn ghost sm" href="index.html">← Landing page</a>
+            </div>
+          </div>
+          <div class="picker-wrap">
+            <span class="dash-badge violet">ROLE PICKER · 8 HOSPITAL VIEWS</span>
+            <h1>Choose who you want to step in as.</h1>
+            <p>Each role opens the live Haven workspace on the screen that matters most to that team — and you can switch personas anytime from the top bar.</p>
+            <div class="picker-grid">
+              ${PERSONAS.map(p => `
+                <button class="persona-card" style="border-top-color:${p.color}" data-pick-role="${p.id}">
+                  <div class="persona-top">
+                    <span class="persona-icon" style="background:${p.color}22;color:${p.color}">${p.icon}</span>
+                    <span class="mini-bars" style="color:${p.color}"><i style="height:7px"></i><i style="height:14px"></i><i style="height:10px"></i></span>
+                  </div>
+                  <h3>${esc(p.name)}</h3>
+                  <p>${esc(p.desc)}</p>
+                  <div class="persona-foot">
+                    <span>Opens on ${esc(p.opens)} →</span>
+                    <span class="persona-avatar">${esc(p.avatar)}</span>
+                  </div>
+                </button>`).join('')}
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function renderPageContent() {
+      const persona = PERSONAS.find(p => p.id === roleId) || PERSONAS[0];
+      const occ = s.beds.filter(b => b.status === 'Occupied').length;
+      const avail = s.beds.filter(b => b.status === 'Available').length;
+      const clean = s.beds.filter(b => b.status === 'Cleaning').length;
+      const occPct = Math.round((occ / Math.max(1, s.beds.length)) * 100);
+      const pendingLabs = s.labs.filter(l => l.status !== 'Ready').length;
+      const pendingBills = s.bills.filter(b => b.status === 'Pending');
+      const outAmt = pendingBills.reduce((a, b) => a + Number(b.amount || 0), 0);
+      const paidAmt = s.bills.filter(b => b.status === 'Paid').reduce((a, b) => a + Number(b.amount || 0), 0);
+
+      if (page === 'dashboard') {
+        const checkedIn = s.appointments.filter(a => a.status === 'Checked in').length;
+        const scheduled = s.appointments.filter(a => a.status === 'Scheduled').length;
+        const completed = s.appointments.filter(a => a.status === 'Completed').length;
+        return `
+          <div class="greeting-banner">
+            <div>
+              <span class="dash-badge gold">VIEWING AS · ${esc(persona.name.toUpperCase())}</span>
+              <h1>Good afternoon, ${esc(persona.person)}</h1>
+              <p>Live operational pulse across patients, wards, diagnostics, and revenue cycle.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="pill-btn" data-act="openModal" data-modal="appointment">＋ Schedule Visit</button>
+              <button class="pill-btn gold" data-act="openModal" data-modal="patient">＋ Add Patient</button>
+            </div>
+          </div>
+
+          <div class="grid g-2" style="margin-bottom:14px">
+            <div class="card">
+              <div class="card-head"><div><h2>Today’s briefing</h2><small>Items requiring clinical or operational attention</small></div><span class="dash-badge emerald">LIVE SYNC</span></div>
+              <div class="brief-row"><div class="brief-left"><span class="dash-badge coral">URGENT LABS</span><span><strong>${pendingLabs}</strong> lab reports still in progress</span></div><button class="pill-btn sm ghost" data-nav="lab">Review →</button></div>
+              <div class="brief-row"><div class="brief-left"><span class="dash-badge cyan">CHECKED IN</span><span><strong>${checkedIn}</strong> patient waiting for clinician</span></div><button class="pill-btn sm ghost" data-nav="appointments">Schedule →</button></div>
+              <div class="brief-row"><div class="brief-left"><span class="dash-badge gold">BED TURNOVER</span><span><strong>${clean}</strong> rooms in cleaning queue</span></div><button class="pill-btn sm ghost" data-nav="beds">Bed board →</button></div>
+              <div class="brief-row"><div class="brief-left"><span class="dash-badge magenta">PENDING BILLS</span><span><strong class="tabular">${money(outAmt)}</strong> across ${pendingBills.length} open charges</span></div><button class="pill-btn sm ghost" data-nav="billing">Billing →</button></div>
+            </div>
+            <div class="card highlight-metric">
+              <div class="card-head"><div><h2>BED OCCUPANCY</h2><small>Across 5 hospital wards</small></div><span class="dash-badge emerald">Includes sample wards</span></div>
+              <div>
+                <div class="big-num tabular">${occPct}%</div>
+                <div style="font-size:12.5px;color:var(--ink-2)"><strong>${occ}</strong> occupied · <strong>${avail}</strong> available · <strong>${clean}</strong> cleaning</div>
+              </div>
+              <div style="margin-top:14px"><button class="pill-btn sm" data-nav="beds">Manage bed board →</button></div>
+            </div>
+          </div>
+
+          <div class="grid g-4" style="margin-bottom:14px">
+            <div class="kpi-card c-emerald"><small>Patients active</small><strong class="tabular">${s.patients.length}</strong><span>Unified directory records</span></div>
+            <div class="kpi-card c-cyan"><small>Open beds ready</small><strong class="tabular">${avail}</strong><span>Out of ${s.beds.length} sample beds</span></div>
+            <div class="kpi-card c-coral"><small>Labs pending</small><strong class="tabular">${pendingLabs}</strong><span>${s.labs.length - pendingLabs} ready to review</span></div>
+            <div class="kpi-card c-violet"><small>Collected revenue</small><strong class="tabular">${money(paidAmt)}</strong><span>${money(outAmt)} pending settlement</span></div>
+          </div>
+
+          <div class="grid g-split">
+            <div class="card">
+              <div class="card-head"><div><h2>Recent appointments</h2><small>Today’s shared clinic queue</small></div><button class="pill-btn sm ghost" data-nav="appointments">View all →</button></div>
+              <div class="table-scroll">
+                <table style="min-width:460px">
+                  <thead><tr><th>Time</th><th>Patient</th><th>Clinician</th><th>Status</th></tr></thead>
+                  <tbody>
+                    ${s.appointments.slice(0, 4).map(a => `<tr><td class="tabular"><strong>${esc(a.time)}</strong></td><td><strong>${esc(a.patient)}</strong></td><td>${esc(a.doctor)}</td><td>${statusBadge(a.status)}</td></tr>`).join('')}
+                  </tbody>
+                </table>
+              </div>
+              <div class="mini-4-counts">
+                <div class="mini-box"><strong class="tabular">${checkedIn}</strong><small>Checked in</small></div>
+                <div class="mini-box"><strong class="tabular">${scheduled}</strong><small>Scheduled</small></div>
+                <div class="mini-box"><strong class="tabular">${completed}</strong><small>Completed</small></div>
+                <div class="mini-box"><strong class="tabular">${pendingLabs}</strong><small>Labs open</small></div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-head"><div><h2>Work that needs you</h2><small>One-click operational queue</small></div></div>
+              ${s.labs.filter(l => l.status !== 'Ready').slice(0, 2).map(l => {
+                const idx = s.labs.indexOf(l);
+                return `<div class="brief-row"><div><strong style="display:block;font-size:12.5px">${esc(l.test)} · ${esc(l.patient)}</strong><small style="color:var(--muted)">${esc(l.id)} · ${esc(l.doctor)}</small></div><button class="pill-btn sm gold" data-act="labReady" data-i="${idx}">Mark ready</button></div>`;
+              }).join('')}
+              ${s.beds.filter(b => b.status === 'Cleaning').slice(0, 2).map(b => {
+                const idx = s.beds.indexOf(b);
+                return `<div class="brief-row"><div><strong style="display:block;font-size:12.5px">Bed ${esc(b.id)} cleaning</strong><small style="color:var(--muted)">${esc(b.ward)}</small></div><button class="pill-btn sm" data-act="bedReady" data-i="${idx}">Mark ready</button></div>`;
+              }).join('')}
+              ${s.bills.filter(b => b.status === 'Pending').slice(0, 1).map(b => {
+                const idx = s.bills.indexOf(b);
+                return `<div class="brief-row"><div><strong style="display:block;font-size:12.5px">${esc(b.service)} · ${money(b.amount)}</strong><small style="color:var(--muted)">${esc(b.patient)}</small></div><button class="pill-btn sm" data-act="billPaid" data-i="${idx}">Record paid</button></div>`;
+              }).join('')}
+            </div>
+          </div>`;
+      }
+
+      if (page === 'patients') {
+        const rows = filtered(s.patients);
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge cyan">PATIENT SERVICES</span><h1>Patients</h1><p>Unified patient directory linked to visits, beds, labs, and billing.</p></div>
+            <button class="pill-btn gold" data-act="openModal" data-modal="patient">＋ Add Patient</button>
+          </div>
+          <div class="card table-card">
+            <div class="table-toolbar">
+              <div class="filter-pills">${['All', 'In care', 'Outpatient'].map(f => `<button class="fpill ${statusFilter === f ? 'active' : ''}" data-sf="${f}">${f}</button>`).join('')}</div>
+              <span style="font-size:12px;color:var(--muted)">${rows.length} of ${s.patients.length} patients</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Patient ID</th><th>Name</th><th>Age</th><th>Department</th><th>Clinician</th><th>Status</th></tr></thead>
+                <tbody>${rows.map(p => `<tr><td class="tabular"><strong>${esc(p.id)}</strong></td><td><strong>${esc(p.name)}</strong></td><td class="tabular">${p.age}</td><td>${esc(p.department)}</td><td>${esc(p.doctor)}</td><td>${statusBadge(p.status)}</td></tr>`).join('') || `<tr><td colspan="6" style="text-align:center;padding:28px;color:var(--muted)">No matching patients.</td></tr>`}</tbody>
+              </table>
+            </div>
+          </div>`;
+      }
+
+      if (page === 'doctors') {
+        const rows = filtered(s.doctors);
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge violet">PEOPLE &amp; CARE</span><h1>Care team</h1><p>Active clinicians, specialties, and live duty roster.</p></div>
+            <button class="pill-btn gold" data-act="openModal" data-modal="doctor">＋ Add Clinician</button>
+          </div>
+          <div class="card table-card">
+            <div class="table-toolbar">
+              <div class="filter-pills">${['All', 'On duty', 'On call'].map(f => `<button class="fpill ${statusFilter === f ? 'active' : ''}" data-sf="${f}">${f}</button>`).join('')}</div>
+              <span style="font-size:12px;color:var(--muted)">${rows.length} clinicians</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Clinician</th><th>Specialty</th><th>Duty Status</th></tr></thead>
+                <tbody>${rows.map(d => `<tr><td><strong>${esc(d.name)}</strong></td><td>${esc(d.specialty)}</td><td>${statusBadge(d.status)}</td></tr>`).join('')}</tbody>
+              </table>
+            </div>
+          </div>`;
+      }
+
+      if (page === 'appointments') {
+        const rows = filtered(s.appointments);
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge gold">SCHEDULING</span><h1>Appointments</h1><p>Shared daily visit queue across all hospital specialties.</p></div>
+            <button class="pill-btn gold" data-act="openModal" data-modal="appointment">＋ Schedule Appointment</button>
+          </div>
+          <div class="card table-card">
+            <div class="table-toolbar">
+              <div class="filter-pills">${['All', 'Checked in', 'Scheduled', 'Completed'].map(f => `<button class="fpill ${statusFilter === f ? 'active' : ''}" data-sf="${f}">${f}</button>`).join('')}</div>
+              <span style="font-size:12px;color:var(--muted)">${rows.length} visits</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Date</th><th>Time</th><th>Patient</th><th>Clinician</th><th>Department</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody>${rows.map(a => {
+                  const idx = s.appointments.indexOf(a);
+                  return `<tr><td class="tabular">${esc(a.date)}</td><td class="tabular"><strong>${esc(a.time)}</strong></td><td><strong>${esc(a.patient)}</strong></td><td>${esc(a.doctor)}</td><td>${esc(a.dept)}</td><td>${statusBadge(a.status)}</td><td>${a.status === 'Completed' ? '<span style="color:var(--muted)">Done</span>' : `<button class="pill-btn sm" data-act="completeAppt" data-i="${idx}">Complete</button>`}</td></tr>`;
+                }).join('')}</tbody>
+              </table>
+            </div>
+          </div>`;
+      }
+
+      if (page === 'beds') {
+        const wards = ['All', 'General ward', 'Private room', 'Semi-private', 'ICU', 'Emergency'];
+        const list = s.beds.filter(b => wardFilter === 'All' || b.ward === wardFilter);
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge cyan">FACILITIES · 20 BEDS</span><h1>Rooms &amp; beds</h1><p>Assign available beds, release rooms to cleaning, and mark turnovers ready.</p></div>
+            <button class="pill-btn gold" data-act="assignFirstBed">＋ Assign Open Bed</button>
+          </div>
+          <div class="filter-pills" style="margin-bottom:14px">
+            ${wards.map(w => `<button class="fpill ${wardFilter === w ? 'active' : ''}" data-wf="${esc(w)}">${esc(w)}</button>`).join('')}
+          </div>
+          <div class="bed-grid">
+            ${list.map(b => {
+              const idx = s.beds.indexOf(b);
+              return `
+                <div class="bed-card ${b.status.toLowerCase()}">
+                  <div style="display:flex;justify-content:space-between;align-items:center">
+                    <strong class="tabular">${esc(b.id)}</strong>
+                    ${statusBadge(b.status)}
+                  </div>
+                  <div style="font-size:11.5px;color:var(--muted)">${esc(b.ward)}${b.patient ? `<br><strong style="color:var(--ink)">${esc(b.patient)}</strong>` : '<br>Unassigned'}</div>
+                  <div style="margin-top:auto">
+                    ${b.status === 'Available' ? `<button class="pill-btn sm gold" data-act="assignBed" data-i="${idx}">Assign →</button>` : b.status === 'Occupied' ? `<button class="pill-btn sm" data-act="releaseBed" data-i="${idx}">Release →</button>` : `<button class="pill-btn sm" data-act="bedReady" data-i="${idx}">Mark ready →</button>`}
+                  </div>
+                </div>`;
+            }).join('')}
+          </div>`;
+      }
+
+      if (page === 'lab') {
+        const rows = filtered(s.labs);
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge magenta">DIAGNOSTICS</span><h1>Lab reports</h1><p>Track open orders and mark completed reports ready for clinician review.</p></div>
+            <button class="pill-btn gold" data-act="openModal" data-modal="lab">＋ New Lab Request</button>
+          </div>
+          <div class="card table-card">
+            <div class="table-toolbar">
+              <div class="filter-pills">${['All', 'In progress', 'Ready'].map(f => `<button class="fpill ${statusFilter === f ? 'active' : ''}" data-sf="${f}">${f}</button>`).join('')}</div>
+              <span style="font-size:12px;color:var(--muted)">${rows.length} reports</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Report ID</th><th>Patient</th><th>Test</th><th>Ordering Clinician</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody>${rows.map(l => {
+                  const idx = s.labs.indexOf(l);
+                  return `<tr><td class="tabular"><strong>${esc(l.id)}</strong></td><td><strong>${esc(l.patient)}</strong></td><td>${esc(l.test)}</td><td>${esc(l.doctor)}</td><td>${statusBadge(l.status)}</td><td>${l.status === 'Ready' ? '<span style="color:var(--emerald)">Ready</span>' : `<button class="pill-btn sm gold" data-act="labReady" data-i="${idx}">Mark ready</button>`}</td></tr>`;
+                }).join('')}</tbody>
+              </table>
+            </div>
+          </div>`;
+      }
+
+      if (page === 'billing') {
+        const rows = filtered(s.bills);
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge gold">REVENUE CYCLE</span><h1>Billing &amp; charges</h1><p>Track patient service charges and settle payments in the local ledger.</p></div>
+            <button class="pill-btn gold" data-act="openModal" data-modal="bill">＋ Add Charge</button>
+          </div>
+          <div class="grid g-4" style="margin-bottom:14px">
+            <div class="kpi-card c-coral"><small>Pending balance</small><strong class="tabular">${money(outAmt)}</strong><span>${pendingBills.length} open charges</span></div>
+            <div class="kpi-card c-emerald"><small>Collected</small><strong class="tabular">${money(paidAmt)}</strong><span>Settled in demo</span></div>
+            <div class="kpi-card c-cyan"><small>Transactions</small><strong class="tabular">${s.bills.length}</strong><span>Linked to patients</span></div>
+            <div class="kpi-card c-violet"><small>Storage</small><strong>Local</strong><span>Saved in browser</span></div>
+          </div>
+          <div class="card table-card">
+            <div class="table-toolbar">
+              <div class="filter-pills">${['All', 'Pending', 'Paid'].map(f => `<button class="fpill ${statusFilter === f ? 'active' : ''}" data-sf="${f}">${f}</button>`).join('')}</div>
+              <span style="font-size:12px;color:var(--muted)">${rows.length} transactions</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Bill ID</th><th>Patient</th><th>Service</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody>${rows.map(b => {
+                  const idx = s.bills.indexOf(b);
+                  return `<tr><td class="tabular"><strong>${esc(b.id)}</strong></td><td><strong>${esc(b.patient)}</strong></td><td>${esc(b.service)}</td><td class="tabular"><strong>${money(b.amount)}</strong></td><td>${statusBadge(b.status)}</td><td>${b.status === 'Paid' ? '<span style="color:var(--emerald)">Recorded</span>' : `<button class="pill-btn sm gold" data-act="billPaid" data-i="${idx}">Record payment</button>`}</td></tr>`;
+                }).join('')}</tbody>
+              </table>
+            </div>
+          </div>`;
+      }
+
+      if (page === 'reports') {
+        return `
+          <div class="greeting-banner">
+            <div><span class="dash-badge violet">INSIGHTS</span><h1>Reports &amp; insights</h1><p>Operational breakdown across departments and live capacity metrics.</p></div>
+            <div style="display:flex;gap:8px">
+              <button class="pill-btn" data-act="exportCsv">↓ Download CSV</button>
+              <button class="pill-btn gold" data-act="backup">↓ Backup JSON</button>
+            </div>
+          </div>
+          <div class="grid g-2">
+            <div class="card">
+              <div class="card-head"><div><h2>Department activity</h2><small>Illustrative weekly visits</small></div></div>
+              ${[['Cardiology', 84, 31], ['Neurology', 70, 24], ['Orthopedics', 58, 19], ['Ophthalmology', 42, 14]].map(([d, w, n]) => `
+                <div class="bar-row"><span style="width:115px">${d}</span><div class="bar-track"><i style="width:${w}%"></i></div><strong class="tabular">${n}</strong></div>`).join('')}
+            </div>
+            <div class="card">
+              <div class="card-head"><div><h2>Recent activity trail</h2><small>Audited local changes</small></div></div>
+              ${s.activity.slice(0, 6).map(a => `<div class="brief-row"><span style="font-size:12.5px">✦ &nbsp;${esc(a)}</span></div>`).join('')}
+            </div>
+          </div>`;
+      }
+
+      return `
+        <div class="greeting-banner">
+          <div><span class="dash-badge">SETTINGS</span><h1>Workspace settings</h1><p>Customize appearance, export local data, or reset sample records.</p></div>
+        </div>
+        <div class="card">
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <button class="pill-btn" data-act="theme">◐ Switch Dark / Light Theme</button>
+            <button class="pill-btn gold" data-act="backup">↓ Download JSON Backup</button>
+            <button class="pill-btn ghost" data-act="resetDemo">↺ Reset Sample Data</button>
+          </div>
+          <p style="margin:16px 0 0;font-size:12px;color:var(--muted)">Local browser demo only. No backend server, authentication, or clinical integration. Do not enter real patient information.</p>
+        </div>`;
+    }
+
+    function renderWorkspace() {
+      const persona = PERSONAS.find(p => p.id === roleId) || PERSONAS[0];
+      const pageTitles = { dashboard: 'Overview', patients: 'Patients', doctors: 'Care team', appointments: 'Appointments', beds: 'Rooms & beds', lab: 'Lab reports', billing: 'Billing', reports: 'Reports', settings: 'Settings' };
+      const doneCount = s.completedChecklist.length;
+
+      document.getElementById('appRoot').innerHTML = `
+        <div class="ws-shell ${sidebarCollapsed ? 'collapsed' : ''}" id="wsShell">
+          <aside class="ws-side">
+            <a class="brand-mark" href="index.html" style="padding:4px 10px 14px"><i>✳</i><span>haven</span>OS</a>
+            <div class="ws-nav-label">Workspace</div>
+            <nav class="ws-nav">
+              <button class="${page === 'dashboard' ? 'active' : ''}" data-nav="dashboard">⊞ &nbsp;Overview</button>
+              <button class="${page === 'patients' ? 'active' : ''}" data-nav="patients">♙ &nbsp;Patients <span class="cnt">${s.patients.length}</span></button>
+              <button class="${page === 'appointments' ? 'active' : ''}" data-nav="appointments">▦ &nbsp;Appointments <span class="cnt">${s.appointments.length}</span></button>
+              <button class="${page === 'beds' ? 'active' : ''}" data-nav="beds">▱ &nbsp;Rooms &amp; beds <span class="cnt">${s.beds.filter(b => b.status === 'Available').length}</span></button>
+              <button class="${page === 'lab' ? 'active' : ''}" data-nav="lab">⚗ &nbsp;Lab reports <span class="cnt">${s.labs.length}</span></button>
+              <button class="${page === 'doctors' ? 'active' : ''}" data-nav="doctors">✚ &nbsp;Care team <span class="cnt">${s.doctors.length}</span></button>
+              <button class="${page === 'billing' ? 'active' : ''}" data-nav="billing">▤ &nbsp;Billing <span class="cnt">${s.bills.length}</span></button>
+              <button class="${page === 'reports' ? 'active' : ''}" data-nav="reports">◷ &nbsp;Reports</button>
+              <button class="${page === 'settings' ? 'active' : ''}" data-nav="settings">⚙ &nbsp;Settings</button>
+            </nav>
+            <div class="ws-side-foot">
+              <button class="pill-btn sm" data-act="openPicker">⇄ Switch role (${esc(persona.avatar)})</button>
+              <a class="pill-btn sm ghost" href="index.html">← Landing page</a>
+            </div>
+          </aside>
+
+          <main class="ws-main">
+            <header class="ws-topbar">
+              <div class="ws-top-left">
+                <button class="icon-btn" data-act="toggleSide" title="Toggle sidebar">☰</button>
+                <div class="crumb">Workspace <span>/</span> <strong>${pageTitles[page] || 'Overview'}</strong></div>
+                <select class="role-select" id="roleSwitcher" aria-label="View as role">
+                  ${PERSONAS.map(p => `<option value="${p.id}" ${p.id === roleId ? 'selected' : ''}>View as: ${esc(p.name)}</option>`).join('')}
+                </select>
+                <span class="api-pill"><i></i> Demo API connected</span>
+              </div>
+              <div class="ws-top-right">
+                <div class="search-wrap">
+                  <span style="color:var(--muted)">⌕</span>
+                  <input id="globalSearch" type="search" placeholder="Search…" value="${esc(query)}">
+                  <kbd>Ctrl K</kbd>
+                </div>
+                <button class="icon-btn" data-act="showActivity" title="Notifications">🔔<span class="notif-badge">${Math.min(9, s.activity.length)}</span></button>
+                <button class="icon-btn" data-act="theme" title="Toggle theme">◐</button>
+                <button class="pill-btn sm ghost" data-act="startTour">▶ Guided demo</button>
+                <button class="pill-btn sm gold" data-act="openChecklist">Start here ${doneCount}/9</button>
+              </div>
+            </header>
+            <div class="ws-wrap">${renderPageContent()}</div>
+          </main>
+        </div>
+
+        <!-- Floating macOS-Style Bottom Dock -->
+        <nav class="bottom-dock" aria-label="Quick dock">
+          <button class="dock-btn" data-act="toggleSide" title="Toggle Menu">☰</button>
+          <button class="dock-btn ${page === 'dashboard' ? 'active' : ''}" data-nav="dashboard" title="Overview">⊞</button>
+          <button class="dock-btn ${orbOpen ? 'active' : ''}" data-act="toggleOrb" title="The Orb AI">✦</button>
+          <button class="dock-btn ${page === 'patients' ? 'active' : ''}" data-nav="patients" title="Patients">♙</button>
+          <button class="dock-btn" data-act="showActivity" title="Activity">💬<span class="notif-badge">${Math.min(9, s.activity.length)}</span></button>
+          <button class="dock-btn ${page === 'doctors' ? 'active' : ''}" data-nav="doctors" title="Care Team">✚</button>
+        </nav>
+
+        <!-- Floating Purple Orb FAB -->
+        <button class="orb-fab" data-act="toggleOrb" title="Open Haven Orb">✦<span class="orb-fab-badge">1</span></button>
+
+        <!-- Orb Slide-Over Drawer -->
+        <aside class="orb-drawer ${orbOpen ? 'open' : ''}" aria-label="Haven Orb Assistant">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
+            <div style="display:flex;align-items:center;gap:8px">
+              <strong style="font-size:15px">The Orb</strong>
+              <span class="dash-badge emerald">✦ Ready</span>
+            </div>
+            <button class="icon-btn" data-act="toggleOrb">✕</button>
+          </div>
+          <div style="display:flex;justify-content:center;padding:6px 0"><canvas id="drawerOrbCanvas" width="120" height="120"></canvas></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px">
+            <div class="seg-bar">
+              ${['ask', 'do', 'go'].map(m => `<button class="${orbMode === m ? 'active' : ''}" data-om="${m}">${m.toUpperCase()}</button>`).join('')}
+            </div>
+            <button class="pill-btn sm ghost" data-act="toggleOrbModel">${esc(orbModel)}</button>
+          </div>
+          <div class="filter-pills" style="margin-bottom:6px">
+            ${['Open beds?', 'Pending labs?', 'Billing total?', 'Go to Beds'].map(q => `<button class="fpill" data-oq="${esc(q)}">${esc(q)}</button>`).join('')}
+          </div>
+          <div class="orb-messages" id="orbMessages">
+            ${orbHistory.map(m => `<div class="orb-msg ${m.from === 'user' ? 'user' : ''}">${esc(m.text)}</div>`).join('')}
+          </div>
+          <form id="drawerOrbForm" style="display:flex;gap:6px">
+            <input id="drawerOrbInput" style="flex:1;background:var(--bg-card);border:1px solid var(--border-strong);border-radius:999px;padding:9px 14px;font-size:12.5px;outline:none" placeholder="Ask about patients, beds, labs…">
+            <button class="pill-btn gold sm" type="submit">Send</button>
+          </form>
+        </aside>`;
+
+      // Attach role switcher & search
+      const rs = document.getElementById('roleSwitcher');
+      if (rs) rs.addEventListener('change', e => {
+        roleId = e.target.value;
+        const p = PERSONAS.find(x => x.id === roleId);
+        markCheck('role');
+        if (p) { page = p.page; statusFilter = 'All'; }
+        render();
+        toast('Switched view to ' + (p ? p.name : roleId));
+      });
+      const gs = document.getElementById('globalSearch');
+      if (gs) gs.addEventListener('input', e => {
+        query = e.target.value;
+        const pos = e.target.selectionStart;
+        if (page === 'dashboard') page = 'patients';
+        render();
+        const next = document.getElementById('globalSearch');
+        if (next) { next.focus(); next.setSelectionRange(pos, pos); }
+      });
+      const of = document.getElementById('drawerOrbForm');
+      if (of) of.addEventListener('submit', e => {
+        e.preventDefault();
+        const inp = document.getElementById('drawerOrbInput');
+        if (inp && inp.value.trim()) handleOrbPrompt(inp.value.trim());
+      });
+      if (orbOpen) drawDrawerOrb();
+    }
+
+    function drawDrawerOrb() {
+      const c = document.getElementById('drawerOrbCanvas');
+      if (!c) return;
+      const ctx = c.getContext('2d');
+      const cx = 60, cy = 60, R = 42;
+      ctx.clearRect(0, 0, 120, 120);
+      const g = ctx.createRadialGradient(cx, cy, 4, cx, cy, R * 1.25);
+      g.addColorStop(0, 'rgba(167,139,250,0.55)');
+      g.addColorStop(1, 'rgba(167,139,250,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(cx, cy, R * 1.25, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = 'rgba(196,181,253,0.75)';
+      ctx.lineWidth = 1;
+      for (let i = -2; i <= 2; i++) {
+        const r = Math.cos((i / 3) * (Math.PI / 2)) * R;
+        const y = cy + Math.sin((i / 3) * (Math.PI / 2)) * R;
+        ctx.beginPath(); ctx.ellipse(cx, y, r, r * 0.28, 0, 0, Math.PI * 2); ctx.stroke();
+      }
+      for (let j = 0; j < 4; j++) {
+        const rx = Math.abs(Math.cos((j * Math.PI) / 4)) * R;
+        ctx.beginPath(); ctx.ellipse(cx, cy, Math.max(3, rx), R, 0, 0, Math.PI * 2); ctx.stroke();
+      }
+    }
+
+    function handleOrbPrompt(text) {
+      markCheck('orb');
+      orbHistory.push({ from: 'user', text });
+      const q = text.toLowerCase();
+      const avail = s.beds.filter(b => b.status === 'Available').length;
+      const clean = s.beds.filter(b => b.status === 'Cleaning').length;
+      const openLabs = s.labs.filter(l => l.status !== 'Ready').length;
+      const outAmt = s.bills.filter(b => b.status === 'Pending').reduce((a, b) => a + Number(b.amount || 0), 0);
+      let reply = `Workspace has ${s.patients.length} patients, ${avail} open beds, ${openLabs} pending labs, and ${money(outAmt)} pending billing.`;
+      if (q.includes('go to bed') || (orbMode === 'go' && q.includes('bed'))) { page = 'beds'; reply = 'Navigated to Rooms & Beds board.'; }
+      else if (q.includes('bed') || q.includes('room')) reply = `${avail} beds are available now, ${clean} are in cleaning, and ${s.beds.length - avail - clean} are occupied.`;
+      else if (q.includes('lab')) reply = `${openLabs} lab reports are in progress (${s.labs.filter(l => l.status !== 'Ready').map(l => l.id + ' ' + l.patient).join(', ') || 'none'}).`;
+      else if (q.includes('bill') || q.includes('pay')) reply = `Pending charges total ${money(outAmt)}. Collected payments total ${money(s.bills.filter(b => b.status === 'Paid').reduce((a, b) => a + Number(b.amount || 0), 0))}.`;
+      orbHistory.push({ from: 'orb', text: `[${orbModel}] ${reply}` });
+      render();
+      const box = document.getElementById('orbMessages');
+      if (box) box.scrollTop = box.scrollHeight;
+    }
+
+    function openFormModal(type, extra = {}) {
+      const m = document.getElementById('modalRoot');
+      const configs = {
+        patient: { title: 'Add a patient', fields: [{ l: 'Full name', n: 'name' }, { l: 'Age', n: 'age', t: 'number' }, { l: 'Department', n: 'department', opts: ['Cardiology', 'Neurology', 'Orthopedics', 'Ophthalmology', 'General Medicine'] }, { l: 'Clinician', n: 'doctor', opts: s.doctors.map(d => d.name) }, { l: 'Status', n: 'status', opts: ['In care', 'Outpatient'] }] },
+        doctor: { title: 'Add clinician', fields: [{ l: 'Full name', n: 'name' }, { l: 'Specialty', n: 'specialty' }, { l: 'Duty status', n: 'status', opts: ['On duty', 'On call'] }] },
+        appointment: { title: 'Schedule appointment', fields: [{ l: 'Patient', n: 'patient', opts: s.patients.map(p => p.name) }, { l: 'Clinician', n: 'doctor', opts: s.doctors.map(d => d.name) }, { l: 'Department', n: 'dept', opts: ['Cardiology', 'Neurology', 'Orthopedics', 'Ophthalmology'] }, { l: 'Date', n: 'date', t: 'date', v: day }, { l: 'Time', n: 'time', t: 'time', v: '11:30' }] },
+        lab: { title: 'New lab request', fields: [{ l: 'Patient', n: 'patient', opts: s.patients.map(p => p.name) }, { l: 'Test', n: 'test', opts: ['Complete blood count', 'Lipid panel', 'MRI scan', 'X-ray', 'ECG'] }, { l: 'Clinician', n: 'doctor', opts: s.doctors.map(d => d.name) }] },
+        bill: { title: 'Add service charge', fields: [{ l: 'Patient', n: 'patient', opts: s.patients.map(p => p.name) }, { l: 'Service', n: 'service' }, { l: 'Amount ($)', n: 'amount', t: 'number' }] },
+        bed: { title: 'Assign bed ' + (extra.bedId || ''), fields: [{ l: 'Patient', n: 'patient', opts: s.patients.map(p => p.name), full: true }] }
+      };
+      const cfg = configs[type];
+      if (!cfg) return;
+      m.innerHTML = `
+        <div class="modal-back" data-close-modal>
+          <form class="modal-box" data-submit-type="${type}" data-bed-id="${esc(extra.bedId || '')}">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <h2 style="margin:0;font-size:17px">${esc(cfg.title)}</h2>
+              <button type="button" class="icon-btn" data-close-btn>✕</button>
+            </div>
+            <div class="form-grid">
+              ${cfg.fields.map(f => `
+                <div class="field ${f.full ? 'full' : ''}">
+                  <label>${esc(f.l)}</label>
+                  ${f.opts ? `<select name="${f.n}">${f.opts.map(o => `<option>${esc(o)}</option>`).join('')}</select>` : `<input name="${f.n}" type="${f.t || 'text'}" value="${esc(f.v || '')}" required>`}
+                </div>`).join('')}
+            </div>
+            <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:18px">
+              <button type="button" class="pill-btn ghost" data-close-btn>Cancel</button>
+              <button class="pill-btn gold" type="submit">Save record</button>
+            </div>
+          </form>
+        </div>`;
+    }
+
+    function openChecklistModal() {
+      document.getElementById('modalRoot').innerHTML = `
+        <div class="modal-back" data-close-modal>
+          <div class="modal-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+              <span class="dash-badge gold">START HERE · ${s.completedChecklist.length} / 9</span>
+              <button type="button" class="icon-btn" data-close-btn>✕</button>
+            </div>
+            <h2 style="margin:0 0 12px;font-size:17px">Guided workspace checklist</h2>
+            <div style="display:grid;gap:7px">
+              ${CHECKLIST_ITEMS.map(([k, lbl]) => {
+                const done = s.completedChecklist.includes(k);
+                return `<div style="display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:var(--bg-elev);border:1px solid ${done ? 'rgba(52,211,153,0.4)' : 'var(--border)'}">
+                  <span style="color:${done ? 'var(--emerald)' : 'var(--muted)'}">${done ? '✓' : '○'}</span>
+                  <span style="font-size:12.5px;${done ? 'text-decoration:line-through;color:var(--muted)' : ''}">${esc(lbl)}</span>
+                </div>`;
+              }).join('')}
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function render() {
+      if (showPicker) renderPicker();
+      else renderWorkspace();
+    }
+
+    // Event delegation
+    document.addEventListener('click', e => {
+      if (e.target.hasAttribute('data-close-modal') || e.target.closest('[data-close-btn]')) {
+        document.getElementById('modalRoot').innerHTML = '';
+        return;
+      }
+      const pr = e.target.closest('[data-pick-role]');
+      if (pr) {
+        roleId = pr.dataset.pickRole;
+        const p = PERSONAS.find(x => x.id === roleId);
+        page = p ? p.page : 'dashboard';
+        showPicker = false;
+        markCheck('role');
+        render();
+        toast('Entered workspace as ' + (p ? p.name : roleId));
+        return;
+      }
+      const nav = e.target.closest('[data-nav]');
+      if (nav) {
+        page = nav.dataset.nav;
+        statusFilter = 'All';
+        render();
+        return;
+      }
+      const sf = e.target.closest('[data-sf]');
+      if (sf) { statusFilter = sf.dataset.sf; render(); return; }
+      const wf = e.target.closest('[data-wf]');
+      if (wf) { wardFilter = wf.dataset.wf; render(); return; }
+      const om = e.target.closest('[data-om]');
+      if (om) { orbMode = om.dataset.om; render(); return; }
+      const oq = e.target.closest('[data-oq]');
+      if (oq) { handleOrbPrompt(oq.dataset.oq); return; }
+
+      const actEl = e.target.closest('[data-act]');
+      if (!actEl) return;
+      const act = actEl.dataset.act;
+      const idx = Number(actEl.dataset.i);
+      if (act === 'theme') document.body.classList.toggle('light-mode');
+      if (act === 'toggleSide') {
+        const sh = document.getElementById('wsShell');
+        if (window.innerWidth <= 720) sh.classList.toggle('mobile-open');
+        else { sidebarCollapsed = !sidebarCollapsed; render(); }
+      }
+      if (act === 'openPicker') { showPicker = true; render(); }
+      if (act === 'toggleOrb') { orbOpen = !orbOpen; if (orbOpen) markCheck('orb'); render(); }
+      if (act === 'toggleOrbModel') { orbModel = orbModel === 'Orb default' ? 'Orb think' : 'Orb default'; render(); }
+      if (act === 'openModal') openFormModal(actEl.dataset.modal);
+      if (act === 'openChecklist') openChecklistModal();
+      if (act === 'startTour') {
+        toast('Guided tour: Switch roles at top, manage beds/labs, or click the purple Orb!');
+        orbOpen = true;
+        render();
+      }
+      if (act === 'showActivity') {
+        document.getElementById('modalRoot').innerHTML = `
+          <div class="modal-back" data-close-modal>
+            <div class="modal-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+                <h2 style="margin:0;font-size:16px">Activity &amp; notifications</h2>
+                <button type="button" class="icon-btn" data-close-btn>✕</button>
+              </div>
+              ${s.activity.slice(0, 8).map(a => `<div class="brief-row"><span style="font-size:12.5px">✦ &nbsp;${esc(a)}</span></div>`).join('')}
+            </div>
+          </div>`;
+      }
+      if (act === 'completeAppt' && s.appointments[idx]) {
+        s.appointments[idx].status = 'Completed';
+        addActivity('Completed appointment for ' + s.appointments[idx].patient);
+        markCheck('appointment');
+        render();
+        toast('Appointment marked completed');
+      }
+      if (act === 'assignFirstBed') {
+        const b = s.beds.find(x => x.status === 'Available');
+        if (!b) return toast('No available beds right now');
+        openFormModal('bed', { bedId: b.id });
+      }
+      if (act === 'assignBed' && s.beds[idx]) openFormModal('bed', { bedId: s.beds[idx].id });
+      if (act === 'releaseBed' && s.beds[idx]) {
+        s.beds[idx].status = 'Cleaning';
+        s.beds[idx].patient = '';
+        addActivity('Bed ' + s.beds[idx].id + ' moved to Cleaning');
+        markCheck('bed');
+        render();
+        toast('Bed moved to cleaning');
+      }
+      if (act === 'bedReady' && s.beds[idx]) {
+        s.beds[idx].status = 'Available';
+        addActivity('Bed ' + s.beds[idx].id + ' marked Available');
+        markCheck('bed');
+        render();
+        toast('Bed marked available');
+      }
+      if (act === 'labReady' && s.labs[idx]) {
+        s.labs[idx].status = 'Ready';
+        addActivity('Lab report ' + s.labs[idx].id + ' marked Ready');
+        markCheck('lab');
+        render();
+        toast('Lab report marked ready');
+      }
+      if (act === 'billPaid' && s.bills[idx]) {
+        s.bills[idx].status = 'Paid';
+        addActivity('Payment recorded for ' + s.bills[idx].patient);
+        markCheck('bill');
+        render();
+        toast('Payment recorded');
+      }
+      if (act === 'backup') {
+        markCheck('export');
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(s, null, 2)], { type: 'application/json' }));
+        a.download = 'haven-hospital-os-backup.json';
+        a.click();
+        URL.revokeObjectURL(a.href);
+        render();
+        toast('Workspace JSON backup downloaded');
+      }
+      if (act === 'exportCsv') {
+        markCheck('export');
+        const csv = 'ID,Name,Age,Department,Doctor,Status\n' + s.patients.map(p => [p.id, p.name, p.age, p.department, p.doctor, p.status].join(',')).join('\n');
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+        a.download = 'haven-patients.csv';
+        a.click();
+        URL.revokeObjectURL(a.href);
+        render();
+        toast('Patients CSV downloaded');
+      }
+      if (act === 'resetDemo') {
+        s = JSON.parse(JSON.stringify(SEED));
+        save();
+        render();
+        toast('Sample workspace reset');
+      }
+    });
+
+    document.addEventListener('submit', e => {
+      const f = e.target.closest('[data-submit-type]');
+      if (!f) return;
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(f));
+      const t = f.dataset.submitType;
+      if (t === 'patient') { s.patients.unshift({ id: uid('PT'), name: d.name, age: Number(d.age), department: d.department, doctor: d.doctor, status: d.status }); addActivity('Registered patient ' + d.name); markCheck('patient'); page = 'patients'; }
+      if (t === 'doctor') { s.doctors.unshift({ name: d.name, specialty: d.specialty, status: d.status }); addActivity('Added clinician ' + d.name); page = 'doctors'; }
+      if (t === 'appointment') { s.appointments.push({ ...d, type: 'Consultation', status: 'Scheduled' }); addActivity('Scheduled visit for ' + d.patient); markCheck('appointment'); page = 'appointments'; }
+      if (t === 'lab') { s.labs.unshift({ id: uid('LR'), ...d, status: 'In progress' }); addActivity('Created lab request for ' + d.patient); markCheck('lab'); page = 'lab'; }
+      if (t === 'bill') { s.bills.unshift({ id: uid('BL'), ...d, amount: Number(d.amount), status: 'Pending' }); addActivity('Added charge for ' + d.patient); markCheck('bill'); page = 'billing'; }
+      if (t === 'bed') {
+        const b = s.beds.find(x => x.id === f.dataset.bedId);
+        if (b) { b.status = 'Occupied'; b.patient = d.patient; addActivity(d.patient + ' assigned to bed ' + b.id); markCheck('bed'); }
+        page = 'beds';
+      }
+      save();
+      document.getElementById('modalRoot').innerHTML = '';
+      render();
+      toast('Workspace updated');
+    });
+
+    document.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        const gs = document.getElementById('globalSearch');
+        if (gs) gs.focus();
+      }
+    });
+
+    render();
+    if (params.get('tour') === '1' && !showPicker) {
+      orbOpen = true;
+      render();
+      toast('Guided demo started — try the Orb or switch roles at the top!');
+    }
+  })();
+  </script>
+</body>
+</html>

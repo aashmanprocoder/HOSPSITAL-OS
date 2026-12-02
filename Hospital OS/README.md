@@ -1,19 +1,20 @@
-# Haven Hospital OS
+# Haven Hospital OS (InvoiceOS-Inspired Redesign)
 
-A responsive, interactive hospital operations demo with a story-led landing page and a separate sample workspace. The visual structure takes inspiration from the supplied CarePoint dashboard and the linked InvoiceOS demo, adapted for hospital teams.
+A dark-mode-first, interactive hospital operations demo redesigned to closely match the visual language, structure, and interactive polish of `https://invoiceos-demo.vercel.app/`, while preserving all Haven Hospital OS workflows.
 
 ## Open the site
 
-Open `index.html` in a current browser to view the landing page. Use **Open the workspace** to enter the dashboard, or open `workspace.html` directly. Both pages use plain HTML, CSS, and JavaScript and do not require an install step or a server.
+- Open `index.html` in any modern browser to explore the 12-section editorial landing page (with scroll progress bar, 7 loose threads, 4-moment patient lifecycle, 5 use-case timelines, 8-role selector, human-in-the-loop staged card, interactive 3D wireframe Orb, 24-module catalog, and woven loom checklist).
+- Open `workspace.html?pick=1` for the 8-persona Role Picker, or `workspace.html` directly for the interactive hospital workspace (with `View as` role switcher, `Start here X/9` progress checklist, floating bottom dock, and slide-over 3D Orb drawer).
+- Zero build step or server required — plain HTML, CSS, and JavaScript with local browser storage.
 
 ## Included workflows
 
-- Search and add patients and clinicians.
-- Schedule appointments and mark a visit complete.
-- Assign beds, release them into cleaning, and mark them available again.
-- Add lab requests and update report status.
-- Add example charges and record payments.
-- Review reports, adjust appearance, and download a workspace data backup.
-- Explore the landing page's workflow stories, role views, and searchable module cards.
+- Register and filter patients and clinicians.
+- Schedule appointments and mark visits complete.
+- Assign beds, release them into cleaning, and mark them available across 5 wards.
+- Create lab requests and mark reports ready.
+- Add service charges, track pending vs. collected revenue, and record payments.
+- Query live workspace counts via the floating Orb assistant, export CSV/JSON backups, and toggle Dark/Light themes.
 
-Changes are stored in this browser using local storage. The example people and records are fictional. This is a local product demo, not a connected hospital information system; it has no sign-in, server, secure access controls, or clinical integrations. Do not enter real patient information or use it to make care, billing, or staffing decisions.
+All records are fictional and stored locally in your browser. Do not enter real patient information or use this demo for clinical or operational decisions.
